@@ -1239,6 +1239,59 @@
       ],
       "updated_at": "2026-11-30T06:56:58.766604+08:00",
       "sent_at": "2026-11-30T06:56:58.766604+08:00"
+    },
+    "2026-12-01": {
+      "urls": [
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://devdocs.io",
+        "https://github.com/AFK-surf/xnulinux",
+        "https://github.com/freeCodeCamp/devdocs",
+        "https://github.com/gary23w/f-ck_data_brokers",
+        "https://github.com/infiniflow/ragflow",
+        "https://github.com/xcl-dev/xcl",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd3E0VmJscHFadFM1YlJqdWFsQlJOWkgzZWQ2UEFGNlJ6bzNpY3FqVFYtQ2h1b1B0Q2J0SQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZVllTSDc5ZW1LSWJydXRaVE1FbG1Ed19oUWVQRm1XbF9ibEVUQ19VT1RHVkJnOThpeU5kbWtFcFFlQ3BhN210WjhkSnA?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IMzlnRWdYZE9mNlZ1VkNsRWt6WndZZ0ZKd0xkZEpaMDk5ZmRCeTNkT0UwUm9wSTZpWkVsVlNRUWlDWHc2MVo5QWJqN3FVaU9EMnl4UFNVT2c?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+        "https://openai.com/business/customer-stories/netomi-2026",
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/034/754.htm",
+        "https://www.ithome.com/1/034/779.htm",
+        "https://www.ithome.com/1/034/782.htm",
+        "https://www.ithome.com/1/034/783.htm",
+        "https://www.ithome.com/1/034/805.htm",
+        "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html"
+      ],
+      "repos": [
+        "afk-surf/xnulinux",
+        "freecodecamp/devdocs",
+        "gary23w/f-ck_data_brokers",
+        "infiniflow/ragflow",
+        "xcl-dev/xcl"
+      ],
+      "titles": [
+        "中方首次将金正恩访华定性为国事访问，接待规格升至最高",
+        "台湾核电公投高票通过，重启时间表将成为 2028 年选战考题",
+        "爱沙尼亚关闭对俄公路和步行口岸，跨境家庭面临至少半年阻隔",
+        "瑞典组成中右翼政府，克里斯特松再获议会支持",
+        "国际刑警组织推进「银色通缉令」，跨境追赃面临程序审查",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI、Anthropic｜OpenAI 提议共建安全标准，Anthropic 再谈前沿模型开发节奏",
+        "OpenAI｜Netomi 把企业客服代理放进品牌网站，按顾客操作调整体验",
+        "OpenAI｜苹果在法庭文件中指称至少 481 项商业秘密遭窃，OpenAI 已反诉",
+        "Google｜皮查伊承诺改进自动封禁，扩大短信验证恢复入口",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜与合作伙伴在以色列扩建算力，目标到 2030 年部署 20 万块 GPU",
+        "英伟达｜新合规主管拟向黄仁勋汇报，国会质询将检验监督权",
+        "华为｜擎云 HM650 鸿蒙台式机开售，起价 6,899 元",
+        "华为｜Pura 90 Plus 率先更新鸿蒙 7.0.0.115，上线 AI 快捷栏"
+      ],
+      "updated_at": "2026-12-01T10:07:28.280773+08:00",
+      "sent_at": "2026-12-01T10:07:28.280773+08:00"
     }
   }
 }
