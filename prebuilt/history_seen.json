@@ -1292,6 +1292,64 @@
       ],
       "updated_at": "2026-12-01T10:07:28.280773+08:00",
       "sent_at": "2026-12-01T10:07:28.280773+08:00"
+    },
+    "2026-12-02": {
+      "urls": [
+        "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "https://github.com/INK-Q/agy-fast",
+        "https://github.com/appsmithorg/appsmith",
+        "https://github.com/browser-use/browser-use",
+        "https://github.com/qianyiai/KuroCat",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yVzg3cEJEVnJLV0E3dmozUC1SOHNES1ctR0EyaU9rUzN2aHNlenIya3c2d05kX3MyclB5ZWU2ODJHVkhHaUUyc0EzeUFEZ2NrN0g5MUo0QlA?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE85NkVCMkEybm5iUWVFSWFjNmtXX3JNRGZfRTlQcnFpbi10b1JRb3BKS2pEMlYxQVJ6WXZQcFpOb2E1NklfclR2SmNLeXluT29CWGlYdVFFSTJLNlpaY2x1WjlJaW5CUzFDckRmOHZsX1FDTndOYUppYXRQRmJLTTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QM3JCajdabFBwZ1FLVmw3TVhPbHptZnRGTDhvaU5Ld2VnSUs3OHM4NHJpM0ZqcEhoQkd0UXdSUThieHFSZ3ZBNEQySEYwcHhPcU0tYnVqSkRaQ2g0QXppVkcxYjdmODRfY0s5SGpVMC1tU3NQaTFRbjhsX1VxZw?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5",
+        "https://openai.com/index/openai-aws-reinvent-2026",
+        "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "https://www.ithome.com/1/035/517.htm",
+        "https://www.ithome.com/1/035/634.htm",
+        "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+        "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      ],
+      "repos": [
+        "appsmithorg/appsmith",
+        "browser-use/browser-use",
+        "deadinternetstudios/100x-engineer-skill",
+        "ink-q/agy-fast",
+        "qianyiai/kurocat"
+      ],
+      "titles": [
+        "巴菲特去世，伯克希尔迎来接班后的第一场考验",
+        "【最新进展】中朝北京会谈结束，双方承诺加强关系",
+        "印度议会改革迈过首道关口，南北各邦将争席位份额",
+        "【最新进展】艾森科特推进组阁，内塔尼亚胡可能不入阁",
+        "俄军袭击损毁乌克兰屋顶，石棉粉尘给清障和重建添风险",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜与 AWS 扩大合作，把企业 AI 部署和安全防护一起卖",
+        "OpenAI｜路透转述：2026 年现金消耗预计升至 450 亿美元",
+        "Google｜内部路线图瞄准能办事的搜索，计划延伸至 2027 年以后",
+        "Google｜美国家长起诉，要求把 Gemini 挡在课堂之外",
+        "Anthropic｜Claude 可通过 Apple Watch 语音使用，先解决随手开口的麻烦",
+        "Anthropic｜AI 辅助密码学论文发布，实际结论远小于预热声量",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达 NVIDIA｜黄仁勋接受近 12 小时闭门质询，周四还有公开听证",
+        "特斯拉 Tesla｜FSD v15 泊车拟加入自选车位，推送范围待公布"
+      ],
+      "updated_at": "2026-12-02T14:30:23.445155+08:00",
+      "sent_at": "2026-12-02T14:30:23.445155+08:00"
     }
   }
 }
