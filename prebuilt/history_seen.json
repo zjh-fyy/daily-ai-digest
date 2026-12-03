@@ -1350,6 +1350,63 @@
       ],
       "updated_at": "2026-12-02T14:30:23.445155+08:00",
       "sent_at": "2026-12-02T14:30:23.445155+08:00"
+    },
+    "2026-12-03": {
+      "urls": [
+        "https://github.com/os6/nospeaker",
+        "https://github.com/processing/p5.js",
+        "https://github.com/readmet3xt-lab/foxhound",
+        "https://github.com/simple-icons/simple-icons",
+        "https://github.com/xikhar/papercraft",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEFudFRnWXltWmNGZ0lDdmN4eGI1NWhIc2h1SW50OVJNQVZTR1J1N3E4bERnZEUwbU1oVl9DeGNDYmFOZ25hN0J5b0ZPLXFUWWdQb0xidVc3d3UybjFpQ2dzcG1laVh0bGs3QVQyazZ1WnFITGdTc1A1bzNIN2hqU0s4RQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5",
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "https://openai.com/index/expanding-our-salesforce-partnership",
+        "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/036/046.htm",
+        "https://www.ithome.com/1/036/049.htm",
+        "https://www.ithome.com/1/036/051.htm",
+        "https://www.ithome.com/1/036/057.htm",
+        "https://www.ithome.com/1/036/059.htm",
+        "https://www.ithome.com/1/036/064.htm",
+        "https://www.ithome.com/1/036/072.htm",
+        "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+        "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+      ],
+      "repos": [
+        "os6/nospeaker",
+        "processing/p5.js",
+        "readmet3xt-lab/foxhound",
+        "simple-icons/simple-icons",
+        "xikhar/papercraft"
+      ],
+      "titles": [
+        "【最新进展】俄军袭击致乌克兰至少25人死亡，德国驻乌使馆受损",
+        "美国酝酿新版北极战略，拟推动加拿大和英国增加安全支出",
+        "【最新进展】国民党丢掉六县市后，主席郑丽文首次道歉、未提辞职",
+        "欧盟开始执行AI私密影像禁令，并向应用商店和搜索平台发函",
+        "一艘载约300人的船在毛里塔尼亚外海出事，伤亡仍待核实",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜Dots 向全球 ChatGPT Plus 用户开放，主打跨应用主动办事",
+        "OpenAI｜与 Salesforce 扩大合作，销售和营销流程接入 ChatGPT 与 Dots",
+        "Google｜Gemini 4 Live 首响降至0.39秒，摄像头画面变化可触发提醒",
+        "Anthropic｜据报道，AWS 首次将 Claude 带入企业本地部署场景",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋接受国会闭门问询后现身 GTC，芯片出口合规仍是焦点",
+        "特斯拉｜奥斯汀 Robotaxi 服务区扩大约56%，全车队累计突破1,000万英里",
+        "特斯拉｜美国推进无方向盘车辆安全标准修订，Cybercab 等待正式规则",
+        "华为｜鸿蒙手机、平板和电脑超过1.03亿台，华为面向海外公布规模"
+      ],
+      "updated_at": "2026-12-03T08:13:07.978839+08:00",
+      "sent_at": "2026-12-03T08:13:07.978839+08:00"
     }
   }
 }
