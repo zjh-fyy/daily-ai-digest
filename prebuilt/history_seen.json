@@ -1407,6 +1407,61 @@
       ],
       "updated_at": "2026-12-03T08:13:07.978839+08:00",
       "sent_at": "2026-12-03T08:13:07.978839+08:00"
+    },
+    "2026-12-04": {
+      "urls": [
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://github.com/MiniMax-AI/MiniMax-M4",
+        "https://github.com/baidu/Unlimited-SVG",
+        "https://github.com/microsoft/markitdown",
+        "https://github.com/mxhm11cr/WSM",
+        "https://github.com/usememos/memos",
+        "https://github.com/wrong-nebula/forma",
+        "https://openai.com/business/customer-stories/intuit",
+        "https://openai.com/index/how-we-measure-alignment",
+        "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/036/646.htm",
+        "https://www.ithome.com/1/036/668.htm",
+        "https://www.ithome.com/1/036/680.htm",
+        "https://www.ithome.com/1/036/684.htm",
+        "https://www.ithome.com/1/036/689.htm",
+        "https://www.ithome.com/1/036/690.htm",
+        "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+        "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+      ],
+      "repos": [
+        "baidu/unlimited-svg",
+        "microsoft/markitdown",
+        "minimax-ai/minimax-m4",
+        "mxhm11cr/wsm",
+        "usememos/memos",
+        "wrong-nebula/forma"
+      ],
+      "titles": [
+        "加拿大放弃原定2030年气候目标，大型项目审批法案闯过关键一关",
+        "叙利亚称海军负责人在沙特军演期间遇袭身亡，胡塞武装宣称发动袭击",
+        "埃塞俄比亚支持阿比转任总统的方案，拟设六年任期",
+        "中国拟监管人机情感陪伴，产品怎样促成依赖成焦点",
+        "中国整治微短剧，当局称约50万部作品已下架",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜公开说明怎样测模型对齐，部署后的行为也纳入监测",
+        "OpenAI｜与Intuit推出NightFalcon，用企业上下文辅助安全调查",
+        "Google｜Pillowfort把草图做成可试玩游戏，还能在画面上直接标注修改",
+        "Anthropic｜加密研究引发升级呼声，公开报道尚无通用加密已被攻破的证据",
+        "MiniMax｜M4开放权重，采用原生多模态与混合专家架构",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋在参院称AI芯片被走私至中国，议员追问公司掌握多少",
+        "特斯拉｜允许已购FSD的HW3车主换车时转移权益，折扣细则待定",
+        "特斯拉｜与SpaceX瞄准圣诞节前宣布交易，股东大会未给出方案"
+      ],
+      "updated_at": "2026-12-04T08:13:26.294785+08:00",
+      "sent_at": "2026-12-04T08:13:26.294785+08:00"
     }
   }
 }
