@@ -44,57 +44,6 @@
       ],
       "updated_at": "2026-11-07T09:18:24.625284+08:00"
     },
-    "2026-11-06": {
-      "urls": [
-        "https://github.com/AutomaApp/automa",
-        "https://github.com/D4Vinci/Scrapling",
-        "https://github.com/NVIDIA/auto-ontology",
-        "https://github.com/mattpocock/skills",
-        "https://github.com/max-sixty/worktrunk",
-        "https://github.com/nextai-translator/nextai-translator",
-        "https://github.com/vercel-labs/agent-desktop",
-        "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1U0FFeTlvVXNka1hrb0tzWk94UXdSS2xLWHZOYjJOQXRXakNpYTVLM3drb19BYV95SnM3SXdiOVBNLWltSk9WV1VQWVI?oc=5",
-        "https://news.google.com/rss/articles/CBMigANBVV95cUxPb0lUVXE1ekJ6YThmaG1JVXZjUU1Qck5IQjRDZ1RpQ1pYSmJtSUI5SVJINkMyV01jZWlrRHJ1enl1MlRremV2Rm9WQk1ZYnF1Nk1xelJaYWtDaG5sVElIR1JyVEpqUG4wN1ZLOUpWY3VSTE9FUDVYV2tzT3htVnczUkluaG5aY1NmMWNEd1NBcXd2aDFsclp3enZZUnRGSmdQWTRxZFFQVEZ1SkRfaUlId2phTTI4ZV9xZ1otRjlNLVJpNWxUcFBqYjhvRThBZnVPUnUxWVViTV9PNWtPUERnOGNVZUdwS2daTElERndGNExIdExyZ01oeXhHNk1tQXctUHhuc0VaX2FzMnFuM2g1R29fX1RGbm5rdkhwa3BoTjVKVTNvek8wYWRBYmlDanBQMlF0Zmlva3piRlZsSkdlaVBLV1puMVk5V1NWM2U0Q2c2SENPd1lNa2FsLTVIQk9mRHpIelhmSDkxN0tSeVZtMl91Q3luQnRXVmVXQlJubi0?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGVmWktzeU5zbmRiaDdiZ2pxbEJhRk94VGN2V1lxUmpTNTFFNjhLR0puTjROeHE4UENDYjQ3OEFNbHdralNNdVJ2ZThsMldHZFlrcDZ1U21BTS1aeHU1aGNUNWRnTHc2SU5DVUktREt0Q3hzUkNhN1VJNDZYR3JLdjhwZUlaQjZCSl9Oa1dfT0d2dUotaWhDMkgxU1RBdVJOSEMwMzJsd0M3TmIyTGZ2WFZpVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNVlmZWpuTHFFVDktVG9OaXlnVl9xSFliZFl4YXFRemVUZDFRRFFaajdEcnQ0b01sQTNJNDVDUkRaQXpLdEY3dGhVUjloVS16UHZIQ0cwUG5wQnpxaDcyX3lvX3A0VFZTb0xjMFBObUJKR3N5cVU2WFhqNzRMcEtjN09HQ3VKcnNIcy15V3VJUTdFRkk1OXhQYlNjMFpELUV0Y2o1MnNNa2dPd3lSN3JJdGM2Z0wzdw?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTcyamlBcmIxWXhDTHlzU09kOEtoS2lWXzMyMS0tU3ltalE4VjNuQVl4R1lXYy0zV3owWDNxNEtDRHlfVmZCUXYxQnFDS3BHeHRCVWd5TUU4WWdiQndzRkNsU0RRaDVrRFAtSWxBdWxfM3pra1gxcXl5UktPVnRraFFhX1hCNDdOcG8yN3h3LURYWVN5Tk1jREE0X3ZqaDl3S183d0pfaEwydjVVYk9zTzAzQkNsSy1FWGVIeQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0F0S042MGswT2lfTFJQd3hZTmdoU1hPZWhuSUVDNUhBdjRQTnRBWjJFRVdVaGNJeHVRNWN4M0hVUGVaNTVtNkU0ZFVOb2RQR2s4WkcwLWNFWXpIUEp4VWx3cTZIWFhWdWtIaUxlUlBoajhxSnZVU1VyWmJCYWItaG4wNENHMFdUTHpuS3NFcW5UUFVqczRxQk45Umh2Z2t0U25URUlMVUVjTGJ6Q1RidlFTbFlwbjlkT1Z0eEl6M3A?oc=5",
-        "https://openai.com/index/introducing-gpt-6-cyber",
-        "https://openai.com/index/openai-to-acquire-pierre",
-        "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-        "https://www.bbc.co.uk/news/articles/c6e3xxwk3k11o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/ckx2qzv835pgo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&at_campaign=rss",
-        "https://www.tesla.com/AI"
-      ],
-      "repos": [
-        "automaapp/automa",
-        "d4vinci/scrapling",
-        "mattpocock/skills",
-        "max-sixty/worktrunk",
-        "nextai-translator/nextai-translator",
-        "nvidia/auto-ontology",
-        "vercel-labs/agent-desktop"
-      ],
-      "titles": [
-        "美国中期选举后，AI 基建担忧冲击科技股",
-        "洛杉矶市长选举变天，美国大城市政治风向受关注",
-        "法国生活成本抗议扩大，工会加入罢工",
-        "特朗普力挺防长，弹劾压力考验华盛顿政治",
-        "中国空间站传来超低温进展",
-        "🧠 AI 大模型与工具御三家",
-        "⚡ 算力与具身智能双巨头",
-        "📈 今日飙升热榜",
-        "[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) 🌟 今日 +2,679 / 总 7,332 Stars | Python",
-        "[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) 🌟 今日 +2,173 / 总 16,851 Stars | Rust",
-        "[mattpocock/skills](https://github.com/mattpocock/skills) 🌟 今日 +2,071 / 总 315,229 Stars | Shell",
-        "[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) 🌟 今日 +1,655 / 总 97,981 Stars | Python",
-        "[max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) 🌟 今日 +546 / 总 11,514 Stars | Rust",
-        "💎 每日宝藏 / 殿堂级项目推荐",
-        "🌟 宝藏推荐 1：[AutomaApp/automa](https://github.com/AutomaApp/automa) 🏆 总 21,710 Stars | Vue"
-      ],
-      "updated_at": "2026-11-11T10:33:31.438628+08:00"
-    },
     "2026-11-09": {
       "urls": [
         "https://github.com/beekeeper-studio/beekeeper-studio",
@@ -1530,6 +1479,58 @@
       ],
       "updated_at": "2026-12-06T08:12:28.177216+08:00",
       "sent_at": "2026-12-06T08:12:28.177216+08:00"
+    },
+    "2026-12-07": {
+      "urls": [
+        "https://github.com/RinDig/icm-architect",
+        "https://github.com/mifi/lossless-cut",
+        "https://github.com/rustdesk/rustdesk",
+        "https://github.com/thesysdev/openui",
+        "https://github.com/unslothai/unsloth",
+        "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BM1JxS01XV1RlVVUwb2NuUmxRN3NNSkJlRU15dFh3WXM3OTRyNWx3QklLX0tDbHdhZ29fMWRJZ2pNc1FTd3ctaUV0YmNiSXB4U0hXWThhM3Y?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YRFpOQS1Wc3lwTDJ1SVZTOW14ZjUwSW45YkRvRG80c1MtQmUtdzB3NjJFSWxsLVBJcHBCeTJKZmRyb1ZDTzdVbWJ4Qy1NX1hhNFFzanh0V3N4OGluRZnBSd3Jlaw?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcTd1MEFLdG9BX28xdFctbTNLVW8yRDc4MFhuTmFxeE5NS0hPWjlIRlF5XzcteGFHdzZEcFc4MTBQdUl3Vkl1TUZ6Y3BXanQ2b0UzMDU1Q2dHYmQtMWZPYk15S1l2OGlRZTRkcTdhV3dYaW8?oc=5",
+        "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/037/788.htm",
+        "https://www.ithome.com/1/037/792.htm",
+        "https://www.ithome.com/1/037/793.htm",
+        "https://www.ithome.com/1/037/798.htm",
+        "https://www.ithome.com/1/037/807.htm",
+        "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      ],
+      "repos": [
+        "mifi/lossless-cut",
+        "rindig/icm-architect",
+        "rustdesk/rustdesk",
+        "thesysdev/openui",
+        "unslothai/unsloth"
+      ],
+      "titles": [
+        "艾森科特称准备组阁，以色列少数派政府方案进入关键几天",
+        "以军称打死哈马斯军事部门负责人，加沙谈判面临新的变数",
+        "舒默宣布不参加 2028 年连任，民主党提前面对接班问题",
+        "数千纽约市民游行悼念遇袭华裔厨师，要求追责和改善地铁安全",
+        "SpaceX 总裁称数据中心急缺技工，算力扩张开始争抢电工和焊工",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI / Google / Anthropic｜美国酝酿限制 AI 密码学研究，三家据报暂停相关工作",
+        "腾讯混元｜HyMath 把开源模型的数学研究可靠性摆上台面",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜美司法部长称未掌握犯罪证据，芯片出口合规仍受国会追问",
+        "特斯拉｜马斯克给 FSD V15 喊出百倍安全目标，机器人也被寄予营收重望",
+        "华为｜鸿蒙星光盛典用 22 台手机做竖屏直播，多机位给创作者出了道实测题",
+        "苹果｜【爆料】内部讨论 AI 助手商店，第三方助手或随 iPhone 应用安装",
+        "苹果｜【爆料】2027 年初拟先更新入门产品，iPhone 18 与 MacBook Air 在列",
+        "📈 今日飙升榜"
+      ],
+      "updated_at": "2026-12-07T08:12:26.855217+08:00",
+      "sent_at": "2026-12-07T08:12:26.855217+08:00"
     }
   }
 }
