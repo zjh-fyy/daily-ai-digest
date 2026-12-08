@@ -1,49 +1,5 @@
 {
   "entries": {
-    "2026-11-07": {
-      "urls": [
-        "https://github.com/AdguardTeam/AdGuardHome",
-        "https://github.com/GyulyVGC/sniffnet",
-        "https://github.com/google/skills",
-        "https://github.com/microsoft/vscode",
-        "https://github.com/mpv-player/mpv",
-        "https://github.com/zed-industries/zed",
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uSlJselBBRGZyb2tEc1VSZjg2MXh6dFFoTXRqRmh4MnRVUUwzWnpCaGdUU0hpM1A4SXkzLVBMb3NkbGFrQ1pBV2RiTU9YUEg4UXRPTllJYkZ1Y19m?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNjNfdF9pQ2NXaVZ4eFVnTjdKcnlfOTdPTHlBNFN2dFk4LUV4T2tpT0g5Y3RHWkg0R1NyekRhNFp3enQ2NzVyZkVNczVkSHc4UWIzY0ZXbldqNVJHZDRkSGtObUxUZU8wNUw0Z21abw?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE11dXlhTkVLQ2RtS3RTR1phUzRVdXlWOU9ydTlBamNYLXA1bkQwejU2NF9uZXdnejd6azlOVGRoVWxSLU9pdk5JcFk4dkQ1eWVvVWlYYUJWa1V3QnpYVkRZVVBPbGpRMHdad1NvWVdYVzc?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjV5NWJDbm9FZ2VFTmNEWHdHVUt5ODJwdlZOQjgzZTdJdkFwN0FzQkNsVFdENVJ3MnZybWFvTXltVVFwYVUyWVY4UjRsaFlFajdwMk9QV1gyRmx2UzFpOTlzaWpZdGRrRG1HVTY1c2lMbGJ1eURCQ2E5M1ljSWZNanViUXI?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVQ5dnhmRzhWblMydDBIaERwZF9NaFprV2JWdW0xdEgydXZNbndkRlVwcDEtbTlfZ3Rnbld2N0FIeVVoYTU2b01wUWpmemxvQlhXTDVDTlI3VkYxaTdfVlNpNnlyOFFKVUtreUsyamZrUXRLWXkwQnR2VUViQ3JFa1BOVzdjZWpQTzFucVh1RnRBN00?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlpNRm5XVy11c3hLY0NRdjh2T3VmOE1LOWQ2LXlvcFhmZlFJYkQya3N3QWxud2UteUZpWVlCTXVHUXZZTjIwRlVQaUhqOGhyM2lDaDJTSGcxMnE5MzhOZ1NHYlJIc1p5bHRxaVZjZDd4MFY2RWMtRkNlYkhSVkdpMlRBWi1PYUNmZGNydXZnOTZFMTFoOHR0azBpUlU1aHpVdFA4dlhCV0dDNm91VE0xSVg0bXZhcF9jaVAzcXYzaldOdw?oc=5",
-        "https://openai.com/index/introducing-gpt-6-cyber",
-        "https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "adguardteam/adguardhome",
-        "google/skills",
-        "gyulyvgc/sniffnet",
-        "microsoft/vscode",
-        "mpv-player/mpv",
-        "zed-industries/zed"
-      ],
-      "titles": [
-        "中美经贸团队视频通话：宏观政策协调释放关键信号",
-        "万亿蒸发后强势反弹：全球科技与 AI 股迎来报复性修复",
-        "第二艘国产大型邮轮“爱达·花城号”正式交付：中国高端造船业进入规模化时代",
-        "强冷空气携大暴雪席卷华北直扑华南：多部门启动极端天气应急",
-        "🧠 1. AI 大模型与工具御三家",
-        "🟣 OpenAI：斩获 1.25 万亿美元估值，重磅发布 GPT-6 Cyber 与湿实验基准",
-        "🔵 Google：DeepMind 赋能新药研发，Gemini 企业数据连接器落地",
-        "🟠 Anthropic：启动 1.5 万亿美元估值 IPO 冲刺，Project EVE 让 Claude 畅玩网游",
-        "⚡ 2. 算力与具身智能双巨头（英伟达 / 特斯拉）",
-        "📈 1. 今日飙升热榜（精选 4 款）",
-        "[google/skills](https://github.com/google/skills) 🌟 今日 +534 stars / 总 22,842 | Python",
-        "[zed-industries/zed](https://github.com/zed-industries/zed) 🌟 今日 +306 stars / 总 93,640 | Rust",
-        "[microsoft/vscode](https://github.com/microsoft/vscode) 🌟 今日 +301 stars / 总 195,027 | TypeScript",
-        "[mpv-player/mpv](https://github.com/mpv-player/mpv) 🌟 今日 +37 stars / 总 37,877 | C",
-        "💎 2. 每日宝藏 / 殿堂级项目推荐"
-      ],
-      "updated_at": "2026-11-07T09:18:24.625284+08:00"
-    },
     "2026-11-09": {
       "urls": [
         "https://github.com/beekeeper-studio/beekeeper-studio",
@@ -1531,6 +1487,63 @@
       ],
       "updated_at": "2026-12-07T08:12:26.855217+08:00",
       "sent_at": "2026-12-07T08:12:26.855217+08:00"
+    },
+    "2026-12-08": {
+      "urls": [
+        "https://github.com/flectar/mail",
+        "https://github.com/jgm/pandoc",
+        "https://github.com/magnitudedev/magnitude",
+        "https://github.com/siyuan-note/siyuan",
+        "https://github.com/tt-a1i/archify",
+        "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNME9QV0c5NklYR3ZJcUdCVXlyelB6LTdQTE02cURheGozM210VlIwSDNOUlVuRmhVcXA1QTN2S2VVdDZseFhSa1EtbWVYOGNpS21sczJqVy1lZHY5TGkzVmZKT0pwOFFjeEV6VFJZX3h4E8yNDdTUmUtU0E0MGltVU5QREVDNmRNMWRXck1wZENEZlItSkVTLU4MlpBMWxKTDNBNmt3OHZCRWdTQXNUUTVwaEhkUDBFeDFVQlRVcFMtOHNVQUVHVk16OFN3SWtjZDF1c1J5amF6d3pYSmNiOWglUEVHZ09TbTNxS0ZmclVEWTVyNk5PS0hJbTg3OEVRRUxfemRfbUxER21yeEdDTUNzSVRQcnZmMTk2WGFqd1hXY0pjbmNDZTR6X2lWRXYyODZmY1psUmNLcWQ4SDA1dzhvc1BETHhFQmFBZklnYzN1M1JqMWFKS0dadWV3TkZmYXlMQkRkOGg5ajgtZ09zaV9rUmpPODJ2LVZDNnJnTlFDcGd3R1JBckxySFJ0ZzBnZGR2UENIWnlBd0dGenU4dnE4WHpUOWZyOVk3MFlE5vZ2xNMkY4SFlkLUlVeFBaUzlRMkYyWmY2dU9sNWlFa1lGNlVUNlFFU2R2OUQtY0dXQ0FaZUhmSVU5WUY1R3pSMHlfNXMyMnRYMTJ3Qk5rNHItbi1qSmZ5OTBhRHh4VXlhMXc3TG5lNjlWNVZvWUY4bEhWX2toUjAxRXZSOEFSSmJ0VUNDbHI0Z2NVVFFzUFg3SmtaR09nMDJqdmNfVXNHd01Nd3Q3OF9aVWtYNjh6czdwZ2tQVUNxbkRZQ3NJWmphQW1uT00yN2gyMQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VdDd4S1JmNDB4eFNRbFhXai14WFNZNVVNcTRhc3lCNHoxd0RpM0ZlTmFXdTYycE9fMmNDYkdQdnZiUXJtcXhyZnZJM1k?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUR5RnlKZkhwZnZqaFk5a1hmcmx6OGNmVTRMQzNpV0JFczZvUHZnSnNabHByNGFKUVZRU0ltN0tMNFJfZkc3blVyN2t6T1pRM09wR0Q1RlpuUEJ0dE5IWlFvM0JBLU5Eamw2UWNhLWhRdHNUQWFhVG9VMjRuc0p5cA?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFk4MlFyZTZCOVFlMGo4azBzdkpBWkdHcHAtNEVsUFlkMXBKVjJCWU1OcjFPNGZPTjBmbC1iOTJEWTZtd2thTE9oNHJpOV90YWk2M25OOXVwTXM1T19SWExUckxQZ0lVX0RibjdULVdwbHBhTkFDalJUbVFFcHNwVWptWDNjdG5mdHo1UnpISzNTQlNlc0hRSE40NWtob29FU3J1dXZsbnYwQkU?oc=5",
+        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/038/309.htm",
+        "https://www.ithome.com/1/038/310.htm",
+        "https://www.ithome.com/1/038/312.htm",
+        "https://www.ithome.com/1/038/313.htm",
+        "https://www.ithome.com/1/038/314.htm",
+        "https://www.ithome.com/1/038/316.htm",
+        "https://www.ithome.com/1/038/319.htm",
+        "https://www.ithome.com/1/038/321.htm",
+        "https://www.ithome.com/1/038/326.htm",
+        "https://www.ithome.com/1/038/328.htm",
+        "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+        "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      ],
+      "repos": [
+        "flectar/mail",
+        "jgm/pandoc",
+        "magnitudedev/magnitude",
+        "siyuan-note/siyuan",
+        "tt-a1i/archify"
+      ],
+      "titles": [
+        "黄仁勋遭参议院严厉质询，对华芯片出口再成国会焦点",
+        "印度加码晶圆制造，工厂动工后要过良率和客户认证两关",
+        "越南公布 9.19 亿美元特朗普大厦计划，同期争取对美贸易协议",
+        "研究记录第三国遣返后的遭遇，多名受访者报告遭受虐待",
+        "MH370 搜索重启，南印度洋指定海域计划累计搜寻 60 天",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜与英伟达、微软和 Notion 推动智能体跨平台共享技能",
+        "OpenAI｜申请驳回校园枪击案诉讼，争点落在平台预警义务",
+        "Google｜Gemini 编程模型 API 据报涨价一倍",
+        "Anthropic｜据报因安全顾虑推迟下一款 Claude",
+        "微软｜苏莱曼称自研模型主动落后前沿两三个月",
+        "阿里巴巴｜HappyWan 单次生成最长 45 秒，API 每秒 0.3 元起",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜披露财务报告内控存在重大缺陷，申报延期",
+        "英伟达｜NeurIPS 展示开放推理模型与工具，参与逾 150 项研究活动"
+      ],
+      "updated_at": "2026-12-08T08:13:06.337401+08:00",
+      "sent_at": "2026-12-08T08:13:06.337401+08:00"
     }
   }
 }
