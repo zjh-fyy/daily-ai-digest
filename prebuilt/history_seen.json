@@ -1544,6 +1544,64 @@
       ],
       "updated_at": "2026-12-08T08:13:06.337401+08:00",
       "sent_at": "2026-12-08T08:13:06.337401+08:00"
+    },
+    "2026-12-09": {
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://github.com/github/spec-kit",
+        "https://github.com/jackwener/OpenCLI",
+        "https://github.com/jesdga95/basalt",
+        "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "https://github.com/wagoodman/dive",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1RnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWJ0Q0M3SFo1X0ZVaGJyb3VJRlNIU2Z5RkRLSmxTOVBoanRreW9yWDhDN3JtUlRpSTRMVldUOEVENjR0T0RWTlNhZVd3U0JqX1d1UmdwMUpnOW83aHlWUw?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/index/millennium-expands-openai-access",
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/038/946.htm",
+        "https://www.ithome.com/1/038/947.htm",
+        "https://www.ithome.com/1/038/954.htm",
+        "https://www.ithome.com/1/038/959.htm",
+        "https://www.ithome.com/1/038/963.htm",
+        "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+        "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+        "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+        "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+      ],
+      "repos": [
+        "github/spec-kit",
+        "jackwener/opencli",
+        "jesdga95/basalt",
+        "rohitg00/ai-engineering-from-scratch",
+        "wagoodman/dive"
+      ],
+      "titles": [
+        "德国选择党拿下萨克森-安哈尔特州，战后右翼执政禁区被打破",
+        "波兰总理在北京谈俄罗斯威胁，爱沙尼亚追问北约能否在 2030 年前做好准备",
+        "澳洲起诉一名会计师，指其涉嫌替中国国安搜集许智峯资料",
+        "肯尼亚高院宣告对美卫生协议无效，项目执行面临重排",
+        "微软要求各国给前沿 AI 划安全红线，行业自律能走多远成焦点",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜Codex 参与 .NET 漏洞响应，微软已发布安全更新",
+        "OpenAI｜Perplexity 披露 GPT-6 使用案例，Millennium 扩大 ChatGPT 和 Codex 覆盖",
+        "Google｜Nano Banana 3 发布，重点放在精细控制和企业批量出图",
+        "Google｜媒体报道 Gemini API 费率翻倍，编程工作流先查实际账单",
+        "Anthropic｜Claude 从公开望远镜数据中找出矮行星候选体",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达 NVIDIA｜【最新进展】美国扩大芯片转运案起诉，指一名高管替 Megaspeed 采购服务器",
+        "特斯拉 Tesla｜假日更新带来 FSD v15，Cybercab 和 Optimus 仍要交付验证",
+        "华为 Huawei｜鸿蒙 7“130”补上蓝牙共享网络，文件管理加入 iCloud 入口"
+      ],
+      "updated_at": "2026-12-09T08:12:37.293158+08:00",
+      "sent_at": "2026-12-09T08:12:37.293158+08:00"
     }
   }
 }
