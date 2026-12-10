@@ -1,56 +1,5 @@
 {
   "entries": {
-    "2026-11-09": {
-      "urls": [
-        "https://github.com/beekeeper-studio/beekeeper-studio",
-        "https://github.com/dsx-ai-factory/nvke",
-        "https://github.com/google-deepmind/mujoco",
-        "https://github.com/meta/astryx",
-        "https://github.com/milind-soni/OpenMausBot",
-        "https://github.com/ranxianglei/billion-context",
-        "https://github.com/sherlock-project/sherlock",
-        "https://github.com/slackhq/nebula",
-        "https://github.com/vercel-labs/agent-browser",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eFBTeVBwWXhldWlJWHpISkNwQ3Q4YTlyTjVHYl9MU1RjUnQtNlpjYXl3aVJTbUE0V3lIRzVpYWhHakRheEVnTzZ3X2pWMkE5ZXhKTGYzX3plbmg1M0xCWjd5ODA5OGpkWG5OZWNacGxKUzhsdXZXRnB4U3NzUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhoaHlMZk8tNWhZWlFEczhOc1FpNnZjcnlZTF9MUDJrVG5mb2NvUkdzZlBldmx2YkhEMkQtdVRuaXpWYkhTcDd2N3VLWlFvLW81S0ttcWxKTUlkdXBOMWRNZUIzS0o4ZVM1Y1dpbUIxRG4waXdxRVlncjJiVTM2TGtTZ0g?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3dmN21ZZVh3M2NlT2d5Z2VXb0Y1dTgyXzloOTdfRHR1UERIaWJaQUdva0tIVEgtTmtNenZYM3QwalA2ZndXT205cmJVUm4wSTJwQzYweGFzOXBpSmx0X0pnY09LYUF4QlFMUVlmRUlDZ0sxb0FXNEF6V2FGWmZ3am8wMndyQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNemhkR1FmRXkwSV9KX0JwZjdOcGkybXFSQk9vVDZjcWc2d3FaQUlwdWNqa3FpanltenZMY3dfanBaSHFEenZ4Y1FCNERkUXZrenZJa2xQOHZpLUE4ZHEwZUJHNkZPcUo2U21kU0NGU0NLNjFhYXhhSDhnTTN5VHFoOVI4Y0dJZzV2c2tXZER2T3drTG00Q0Rjb2NHYi1jYkZLUE9NdUQtcFdhekg5bEcteWZ6MHdwVnp3dkJyelpLMVFpOWZWdlRveVdySTRselFxUHdJS3F5dmE4eWV4bUVnVUJLank5aW1iRFVLeHZvd1IxbFBXMF9YaTRhb1VPci1fUmVhZnI0OFE?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjF4bmIwTExReVktQzZJN1I3a1QxTzN4MUkxYmx0ODdvUHplRHctWnZkY05lTVVWTnpiUUd4Q3RyZkdST2xNMVVpQ2JmZVR6UV9makVRbmNJbFRUc1hfbkxyaWpmWFZVSlppWjRGNUxSWnpFaW5Vc0dfTGFoODBXdi04d21PQjhaaE5DTU56blhYZEFOMVRxZ2lhNkpGTVljT1Y0?oc=5",
-        "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-        "https://openai.com/index/partnering-with-hacktron",
-        "https://www.bbc.co.uk/news/articles/cwvgr20mmmevo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cxr5yyg2nj9eo?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "beekeeper-studio/beekeeper-studio",
-        "dsx-ai-factory/nvke",
-        "google-deepmind/mujoco",
-        "meta/astryx",
-        "milind-soni/openmausbot",
-        "ranxianglei/billion-context",
-        "sherlock-project/sherlock",
-        "slackhq/nebula",
-        "vercel-labs/agent-browser"
-      ],
-      "titles": [
-        "美伊局势最新进展：特朗普称，谈判若有进展，再次打击可能性极低",
-        "以色列总统授权埃森科特组阁：拿到任务，不等于政府已经成立",
-        "埃及两列火车相撞：7人死亡、逾百人受伤",
-        "中国成功发射卫星互联网低轨29组卫星：太空网络继续补网",
-        "新西兰选情异常胶着：选民对传统大党的耐心正在流失",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI × Hacktron：Agent 越能干，安全边界越重要",
-        "OpenAI 发布 BioBasicsBench：AI 科研助手开始补考“实验基本功”",
-        "Google Gemini：办公助手的竞争，落在真实文件工作流",
-        "Anthropic 被曝达成34亿美元发电交易：模型竞争开始拼“供电确定性”",
-        "⚡ 算力与具身智能双巨头（英伟达 NVIDIA & 特斯拉 Tesla）",
-        "GPU 生态观察：NVKE 想解决“卡买到了，集群却难管”",
-        "具身智能观察：MuJoCo，让机器人先在虚拟世界练基本功",
-        "📈 今日飙升热榜",
-        "[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) 🌟 今日 +2,372 / 总103,373 Stars | Python"
-      ],
-      "updated_at": "2026-11-11T10:33:31.451146+08:00"
-    },
     "2026-11-10": {
       "urls": [
         "https://github.com/Kunzisoft/KeePassDX",
@@ -1602,6 +1551,71 @@
       ],
       "updated_at": "2026-12-09T08:12:37.293158+08:00",
       "sent_at": "2026-12-09T08:12:37.293158+08:00"
+    },
+    "2026-12-10": {
+      "urls": [
+        "https://github.com/PurpleDoubleD/locally-uncensored",
+        "https://github.com/hindsightai/hindsight",
+        "https://github.com/langbot-app/LangBot",
+        "https://github.com/langgenius/dify",
+        "https://github.com/ollama/ollama",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kcXpCRDV1Q2lEMFh1SFFxYm1GS3JWTVhLVG9ndDkzeGJPWnhqdEk4Vm5fUXlXX2J4bm51UzJ0WGxqa2NCNXphQUQ5NjQ?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xUGpkMlhndDZWcmZiMzkza3RMSldDbmFDSWdPUmpYY3o5eFRnVHNIaXg3RkVzY0lTNk1LYUNCaEp1Qll6TmpHeUd4ZWxjM1Boc1lSNW9vWkFPbkRUV2loTDV2T1NZZzlTMnBWaE1nSTg?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KRzB0eXpGeXoxTlV5dHV1UmhwTEk0MWZ1Q2Qtd0hVNnhHcmpVdlRZSVI2cGlva2RrTUxRSHBNajRaZ3ZwTXE4S29lQXRGNTgySDBFNFVaLTRqTlFJQ091cmNOYTFEZng1OTdTOGIxUGVvTUZ3Zk4yc0xXalNCZw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzB3TGRBOU1yU2Y4QkJzY1dIMTVCWE91TkJFT1E2cmJydExaUVYzYWlnUDVjR0h6czRDR0dQcEc5VW1maFIwaThCTk1BZGhVNmRiMVl4c3ZDdjVQbG1NRHBaREIzYXdHc0xJdFVUZl9MU3Y0UkZSeW5xNDVnZjAtMTR2SWlkcHNuNDFGQmtxZEE5RmllN1E?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/039/535.htm",
+        "https://www.ithome.com/1/039/541.htm",
+        "https://www.ithome.com/1/039/546.htm",
+        "https://www.ithome.com/1/039/550.htm",
+        "https://www.ithome.com/1/039/578.htm",
+        "https://www.ithome.com/1/039/579.htm",
+        "https://www.ithome.com/1/039/586.htm",
+        "https://www.ithome.com/1/039/587.htm",
+        "https://www.ithome.com/1/039/588.htm",
+        "https://www.ithome.com/1/039/589.htm",
+        "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+        "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      ],
+      "repos": [
+        "hindsightai/hindsight",
+        "langbot-app/langbot",
+        "langgenius/dify",
+        "ollama/ollama",
+        "purpledoubled/locally-uncensored"
+      ],
+      "titles": [
+        "美联储加息，白宫希望降下来的融资成本还要往上走",
+        "鲁比奥斥泽连斯基“不知感恩”，美欧对俄谈判出现公开分歧",
+        "【最新进展】艾森科特与极端正统派政党达成协议，以色列周四拟表决",
+        "BBC称陈吉宁落马后张国清赴上海，交接牵动二十一大人事预期",
+        "Amadeus故障波及香港和日本，日航逾百班航班取消",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜ChatGPT可提前介入持续出现暴力风险的对话",
+        "OpenAI｜一次普通查询耗电约0.33瓦时，长任务抬高整体均值",
+        "OpenAI｜马自达用Astra探索碰撞部件与空气动力学仿真",
+        "Google｜Gemini Minis进入Workspace，企业智能体开始接入对手模型",
+        "Anthropic｜Claude新增Explore页面，同事做过的小工具可以集中找",
+        "小米｜MiMo-V3公开循环架构，7000亿参数模型只多用0.74%的参数",
+        "博通｜五家前沿模型厂商共拟定制芯片路线，合作已排到2029年以后",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋基本年薪降至1美元，克雷斯获现金和股票奖励"
+      ],
+      "updated_at": "2026-12-10T08:15:12.898099+08:00",
+      "sent_at": "2026-12-10T08:15:12.898099+08:00"
     }
   }
 }
