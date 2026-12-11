@@ -1,53 +1,5 @@
 {
   "entries": {
-    "2026-11-10": {
-      "urls": [
-        "https://github.com/Kunzisoft/KeePassDX",
-        "https://github.com/anthropics/skills",
-        "https://github.com/excalidraw/excalidraw",
-        "https://github.com/google-deepmind/mujoco",
-        "https://github.com/meta/astryx",
-        "https://github.com/sherlock-project/sherlock",
-        "https://github.com/vercel-labs/agent-browser",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCTmk0c0tyNmVjUlFGNGlCZUtLSkxDQS13Unc1LUVXanhOVmt2a2xTLUQ2Vm5LZ2RLQnMzVUhUQXFLTVBfd1VQZi01V0ppVkZLU0VIcXNJT3V3Ul9ZSEFUS3l6S2ZLY0tHOVgxNw?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4anRfX05mb044dVpES09scWxsZ19DYmJXWFg1WUw2Sy1DTm8xQzczY1dGdDg2aENiYlBaeVNnNm8xbWVqcVo3RTNiS0tkdHBwQ1dibEdPT0xTNnRrS3ozb1lHSXhBXzBpYzlZZDRnREl1SW1ua3Zn?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ013VzNBQmNZSGVSSUNoTTlwWmhiVWktOUVEenhmcjJJUFptWFg5TnNhOFFBNkpMOE9tenk3b3RudEFwR3R2emJzRWQ4SjZDSjk1N25BcmVNLVJCRlpZMHRtbm5Ma3pCX3phZklfOHpuQjlzRG5iTmlHQXE0UkNsdlVFNmpldHdE?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2hKNTcydHJDZGEzRlA2V3BsU0k0ZDdibmxRSGgzS3RvUlh3b0hyTVZ1Tnpqa1Z2R2ZvcjdfeTV6ZEV0bTU3UG5ROXYxYUgtOWZHWUVWazkzUm5vOHo2OFhqT3V2RlBjWVkyMF9VUU8tSFlJdkVzVEYyb1VVRnRjaTlUTm82dGc2MUxBQWNBdlp0M1pqUGVBNy1hLXk?oc=5",
-        "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-        "https://openai.com/index/control-room",
-        "https://www.bbc.co.uk/news/articles/c6zxjx01vyleo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmg474vk6dyqo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwr5y58jjp8ro?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "anthropics/skills",
-        "excalidraw/excalidraw",
-        "google-deepmind/mujoco",
-        "kunzisoft/keepassdx",
-        "meta/astryx",
-        "sherlock-project/sherlock",
-        "vercel-labs/agent-browser"
-      ],
-      "titles": [
-        "俄乌美重启三方会谈：释放灵活信号，距离停火仍有关键门槛",
-        "法国指责伊朗攻击超市冷柜：网络战正在触碰日常生活",
-        "共和党议员拟推动弹劾防长：真正的压力可能来自党内",
-        "太原高层建筑火灾致14人死亡：追责不能只停在起火点",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：ChatGPT Enterprise进入AWS Marketplace，先打通企业采购关",
-        "OpenAI：推出Control Room，给研究算力装上集中“急停键”",
-        "Google：Antigravity新增知识工作界面，Agent开始争夺非程序员用户",
-        "Anthropic：Claude把能力边界推向电子原型设计",
-        "Anthropic：据报IPO拟融资最高693亿美元，资本耐心面临检验",
-        "⚡ 算力与具身智能双巨头（英伟达 NVIDIA & 特斯拉 Tesla）",
-        "英伟达：调查消息冲击股价，市场开始重新计价关键人物风险",
-        "📈 今日飙升热榜",
-        "[anthropics/skills](https://github.com/anthropics/skills) 🌟 今日 +1,038 / 总191,101 Stars | Python",
-        "[meta/astryx](https://github.com/meta/astryx) 🌟 今日 +3,278 / 总20,311 Stars | TypeScript"
-      ],
-      "updated_at": "2026-11-11T10:33:31.462146+08:00"
-    },
     "2026-11-11": {
       "urls": [
         "https://github.com/Eugeny/tabby",
@@ -1616,6 +1568,62 @@
       ],
       "updated_at": "2026-12-10T08:15:12.898099+08:00",
       "sent_at": "2026-12-10T08:15:12.898099+08:00"
+    },
+    "2026-12-11": {
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "https://github.com/excalidraw/excalidraw",
+        "https://github.com/koala73/worldmonitor",
+        "https://github.com/mksglu/context-mode",
+        "https://github.com/nextai-translator/nextai-translator",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaU1pjSFcxbHdRVlM3V0ZvVWtCZDFsaWFkN1Zhamg5UEpLdC15S3dKT2VVU3FObGhYNUNlM1h3SjFoQUpabDBMYUlfSEZRVjV4elY4c2lZYWxXWDV6RVFfeHJEaXhCVXB5dmUyYUxsNEI?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNXgzdHNPYWlFZ1F5Undob0NpM2hwUm9zMFByS0Y0dktscm03WElJMWdiWE9EeUc2Z3BjNFVkeTdmVTRIWUU5dnF5NEdub0NpM2hwUm9zMFByS0Y0dktscm03WElJMWdiWE9EeUc2Z3BjNFVkeTdmVTRIWUU5dnF5NEdub0NpM2hwUm9zMFByS0Y0dktscm03WElJMWdiWE9EeUc2Z3BjNFVkeTdmVTRIWUU5dnF5NEdub0NpM2hwUm9zMFByS0Y0dktscm03WElJMWdiWE9EeUc2Z3BjNFVkeTdmVTRIWUU5dnF5NEdubldZVGdGODUwRmx0YjhkaU1ycWtWU3N2YTFJZlBnVk1GZg?oc=5",
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/040/193.htm",
+        "https://www.ithome.com/1/040/197.htm",
+        "https://www.ithome.com/1/040/203.htm",
+        "https://www.ithome.com/1/040/205.htm",
+        "https://www.ithome.com/1/040/207.htm",
+        "https://www.ithome.com/1/040/211.htm",
+        "https://www.ithome.com/1/040/215.htm",
+        "https://www.ithome.com/1/040/222.htm",
+        "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+        "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+        "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+        "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      ],
+      "repos": [
+        "excalidraw/excalidraw",
+        "koala73/worldmonitor",
+        "mksglu/context-mode",
+        "nextai-translator/nextai-translator",
+        "xiaomingx/ai-money-maker-handbook"
+      ],
+      "titles": [
+        "【最新进展】艾森科特赢得信任投票，接替内塔尼亚胡出任以色列总理",
+        "中央提出优化以旧换新，明年“国补”先看品类和门槛",
+        "塔甘罗格遇袭，俄方通报 14 人死亡；普京警告战事外溢",
+        "卡尼披露加拿大正筹建首个专门的对外情报机构",
+        "AI 企业推动澳大利亚修改版权法，创作者担心授权议价权缩水",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜用 100 道冷冻电镜任务测试模型，部分简单结构达到专家结果",
+        "OpenAI｜新增两个投资者关系岗位，为可能的 2027 年上市铺路",
+        "Google｜Gemini 发布两款转录模型，长录音支持逐词时间戳",
+        "Google｜桌面 Chrome 可按场景调用 Gemini 技能，比价和查资料省去重复设置",
+        "Anthropic｜Claude Duet 取消等候名单，能主动从邮件和日历里找待办",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜【最新进展】拟保留区域云设备所有权，限制合作方转售",
+        "特斯拉｜媒体称 Cybercab 无人乘车服务扩至迈阿密，欧洲 FSD 仍待监管消息",
+        "华为｜Pura X Max 海外版确认支持 5G，麒麟 9030 Pro 仍是媒体消息"
+      ],
+      "updated_at": "2026-12-11T08:13:05.252488+08:00",
+      "sent_at": "2026-12-11T08:13:05.252488+08:00"
     }
   }
 }
