@@ -1,56 +1,5 @@
 {
   "entries": {
-    "2026-11-11": {
-      "urls": [
-        "https://github.com/Eugeny/tabby",
-        "https://github.com/anthropics/skills",
-        "https://github.com/google-deepmind/mujoco",
-        "https://github.com/homeassistant-ai/ha-mcp",
-        "https://github.com/meta/astryx",
-        "https://github.com/thedaviddias/Front-End-Checklist",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWbU5lcUNVWXRCekFsSU94dWpWem9wbElDT3k4T0FnT3NDM0t5LW5xS0RoN041U215TXRmbmRYWTlhckExdG5valhQU1VHWlBOYmIyVEJPLWxrRXlnNHZpZnNGQjE?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YTlc1cEZWU3ZUNUlWbWNBN1NRNmFfMVlxSXBiandCZ1pzREFTaEJTYVlKOTJxcjdFS2JYTl9mVmVMRDZ3Z2ZJM2E1NEVmdXNVV3VySTJLR1hTSWNEeWZIOHNJekVER2F5?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWWWhzNWttUWJZVjlpX2xCcnhyRVhRVGNBVnlXWGZBWnNVbE55bm1SQVVfR2xuekhqbVJCZkVmRlZFS0xZMmZvdXVkVF9pX0g4V3cwSzZDV1hEMHBVazNRSVlPejM0ZXpWeERaWVpyZ0lDdHF3aGc?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE40WWRMa0xmRm9vTGdfM2E0MXRhQUtaMmc1QnZzdm4tVG5zSlJsMWxnRzJsMXhxdlJHcC1hb0NTTF8tU25OODhVdjd4Z2JpYnpHQ3BnNktJbUZQcnFrbEJ4UW5EOXR4YVI2TXU5SnhWWXp1Y3AyeVpwVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjhqRF9QRmhSOGk3dGZjNFY1TFJZdGVfejQtRVVBUVFIS2RZQ0JZWVI1Z3ZzekdfYkYxVFNkWWN2VFgxSlRuc2dVcV9hQ3BjVDlheGQwUG94UzkzbkNtU2syZ3pBYWstRENIWFRVT0F1RUd0LWNlOThtSnFYb0c0RG9TdEpRdmc?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnFDRm1lR21jZXRpR2JUak1nSUpZeU9jSXkzRFVfanhaVll4clRtdWUyZzZFeXcwb2ZiS0NsUmoxaFZkcDlGbnJqa2lIM2hBdmNqb0hPTWl4UWc2LXFXcmRPbHF4Q2VzZWQ2UG96Y1FrUzE3dkVUT0dvNHkzLWN0Y25ZR3V1SVE0TGxxb1U5YVNfRUJxc25iaVZR?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOS1FMM2Rhc1RaOWNteEpIRDZLV2RNanAxOEtlY25LQ0tLejhndUQ1M1lpRFdXQjdkMnJ1SGxQSFhSODByVDhrWHp4dzdqM01pTzhTTVBpY2swLTZncWFJU1NaeXlTYk0tbFFzOVFISWFuamYzaXhiNlFfQmZoekk4YXkyaHdBRDhLMF9DSmo4UEZUV0pWcEVYZUNGci1iZw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUtnS210c1pKNVpEZXJ1V1JpdUdyZ0h5OGh2SzVCXzJaVGRwaDZnb0NQZUxFS0ZFWmxwbU53ZlJtdlBkOWplZHdaNkloU0xwV3hvdlpjNnh0R1FISXdMOExfc09JckJqTWxjSWlZSjZpN0RWR1kyRUF6YUlXN0dqSm5XQU5TUmFmbWpFbGlzT3FZRllaMGU4cld0cDlsaFVYY0IzV2ZNYmwxYW0yd1FDaw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFRaS1IwRWlsMG5CWnhCV0pEUkdtcjU0MHY4a0Vnb0RFem90WWl5cFg4VXhqcmlOM2VzaVZnY0ZfSVJ6TnU0SE1wbFNzMVpaV0ZIcHdURFBoQnNsY0Y5cktFbTVlV0FpSnNpcF9MVkNlWUstWGtKU0ZicDZTQmpCdUNyczlPemVpRF9HRExBdExqZk9CbU96bjFqVV9HNVh3NWowZGlMcHBHUnRtRkpYVzYtTjY5cC1iYnNXcENzTDZtZw?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWgwbFNYa2Z4R1pzeU83WUhSVTUwSG9vTC1tT0lfV0FMZk1oWGlNellpU083T2M2VGJDV19fLXhJY3N4dHJUUnUxMTNSeU1XdVdtd3YxNWZ6RWxlcTE1RTRyZDB5UDAweUhFTk9wRjVmNGlzSFUxOEpZTkc0TEdJY05DN3VNRDlidmJnVlJHTEY5dTJaakVFX0x3Mkl2TEZFTDBfN3dBTXhZVkxVRG41X2lyMENmWVFJQ2hHbWs0bHdzem5NSER6d0xhMjl0dw?oc=5",
-        "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-        "https://openai.com/index/introducing-businesses-chatgpt",
-        "https://www.bbc.co.uk/news/articles/c8wy9y37z30vo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/crd939lpzjp9o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cxnv0v4yln7do?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "anthropics/skills",
-        "eugeny/tabby",
-        "google-deepmind/mujoco",
-        "homeassistant-ai/ha-mcp",
-        "meta/astryx",
-        "thedaviddias/front-end-checklist"
-      ],
-      "titles": [
-        "最新进展｜俄美乌结束阿布扎比首日会谈，重启对话还不是停火",
-        "以色列新议会宣誓就职，内塔尼亚胡对手获组阁先手",
-        "肯尼亚面临强降雨预警，防洪的第一道关是预警能否到户",
-        "马来西亚前总理纳吉布转为居家服刑，1MDB案定罪并未撤销",
-        "驻日中国使馆遭非法侵闯案二次开庭，日方检方求刑18个月",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "⚡ 算力与具身智能双巨头（英伟达 NVIDIA & 特斯拉 Tesla）",
-        "📈 今日飙升热榜",
-        "[meta/astryx](https://github.com/meta/astryx) 🌟 今日 +3,108 Stars / 22,793 Stars | TypeScript",
-        "[anthropics/skills](https://github.com/anthropics/skills) 🌟 今日 +1,679 Stars / 192,312 Stars | Python",
-        "[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) 🌟 今日 +456 Stars / 17,346 Stars | C++",
-        "[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) 🌟 今日 +790 Stars / 6,647 Stars | Python",
-        "💎 每日宝藏 / 殿堂级项目推荐",
-        "🌟 宝藏推荐 1：[Eugeny/tabby](https://github.com/Eugeny/tabby) 🏆 75,372 Stars | TypeScript",
-        "🌟 宝藏推荐 2：[thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) 🏆 74,698 Stars | MDX"
-      ],
-      "updated_at": "2026-11-11T10:33:31.473147+08:00"
-    },
     "2026-11-12": {
       "urls": [
         "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -1624,6 +1573,52 @@
       ],
       "updated_at": "2026-12-11T08:13:05.252488+08:00",
       "sent_at": "2026-12-11T08:13:05.252488+08:00"
+    },
+    "2026-12-12": {
+      "urls": [
+        "https://github.com/DietrichGebert/ponytail",
+        "https://github.com/open-webui/open-webui",
+        "https://github.com/shadcn-ui/ui",
+        "https://github.com/xtool-org/xtool",
+        "https://github.com/zed-industries/gpui",
+        "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/040/794.htm",
+        "https://www.ithome.com/1/040/796.htm",
+        "https://www.ithome.com/1/040/798.htm",
+        "https://www.ithome.com/1/040/799.htm",
+        "https://www.ithome.com/1/040/803.htm"
+      ],
+      "repos": [
+        "dietrichgebert/ponytail",
+        "open-webui/open-webui",
+        "shadcn-ui/ui",
+        "xtool-org/xtool",
+        "zed-industries/gpui"
+      ],
+      "titles": [
+        "[「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間](https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss)",
+        "[哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件](https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss)",
+        "[特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉](https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss)",
+        "[Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？](https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss)",
+        "[中央經濟工作會議定調2027：就業躍升為最大關切](https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss)",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini、Claude）",
+        "⚡ 科技四巨头（英伟达 / 特斯拉 / 华为 / 苹果）",
+        "📈 今日飙升热榜（新锐精选）",
+        "[zed-industries/gpui](https://github.com/zed-industries/gpui) 🌟 今日 今日 +1,080 / 总 Star 5,390 | Rust",
+        "[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) 🌟 今日 今日 +643 / 总 Star 209,379 | JavaScript",
+        "[xtool-org/xtool](https://github.com/xtool-org/xtool) 🌟 今日 今日 +530 / 总 Star 17,466 | Swift",
+        "💎 每日宝藏 / 殿堂级项目推荐（固定精选 2 个）",
+        "🌟 宝藏推荐 1：[shadcn-ui/ui](https://github.com/shadcn-ui/ui) 🏆 总 Stars: 84,000+ | TypeScript",
+        "🌟 宝藏推荐 2：[open-webui/open-webui](https://github.com/open-webui/open-webui) 🏆 总 Stars: 72,000+ | Python/Svelte"
+      ],
+      "updated_at": "2026-12-12T08:11:18.954809+08:00",
+      "sent_at": "2026-12-12T08:11:18.954809+08:00"
     }
   }
 }
