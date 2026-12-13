@@ -1,69 +1,5 @@
 {
   "entries": {
-    "2026-11-12": {
-      "urls": [
-        "https://github.com/ZhuLinsen/daily_stock_analysis",
-        "https://github.com/mudler/LocalAI",
-        "https://github.com/shadcn/improve",
-        "https://github.com/storytold/photocraft",
-        "https://github.com/we-promise/sure",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUwtUm9aekMxaVBBVU42THhBU0s4R3lvd3c3X1ZLazJrRmo2ZUtnSEJpNHA4VkVjT3prUHl2ZEN0YzZCdTVHN0xPVDVOcm1KdVpnME11N3lHMUlzQjZhYnNUUGktQjh3aU9TUTFtWFE1RDl3NzBxbFB5SVdrUVFwWnlsSUJqZGVzclVEcndnLWNOVkw0RWF1OG1pdTFFdDVraFJMUVJVd3BWZWlRWXZpWTZvMEZBWk1Od0x5N1p0Qlk0VVM4SE1DbXhWeEdUVmdM?oc=5",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jTGZfSUozd1ZXYVdGUTdCLURraG91U3N0blIxbUlMVnBaZFVGZmIxdHVuNFIxdlFFc094TDNHNlZLYm1ZdkZqbg?oc=5",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
-        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9odTMyQ0JncEF5NG8xNDEyZjZnMGl3S25lWC1yTm12N3J3QVZOSnVmNXRYSk5Ua0dVdkMyRTQyakZveU5oQm5uU0otcWI?oc=5",
-        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kLWtXOXBtSUNOWHlOYWRGQmE2TG1GaEFvSHgyQTdvRXVoYlJfQ3ZzN2JrdzRteWhYalptQTIyWEdmQ2JleFhpdXhXUWQydw?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wLXdPOXNWVzBhdFo5U09SSm5paUlWc0phMkxCS0lFYXZwaGFmQlBUUWpIRjZlS2ZIWnR1eXMyOHZDN2NHR1ZkTGZTek4xZXROYjZUOVN2TXA?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tOXlsZ1pJNzhfU2hudVA1WXZoR3VpSjhtbl9mc0VxNWNDZUdRWDhrekhLMDRkVGxmeFVINW84cWN6MEVjMnR5YUktQW9GdEFPN3pmU3BoTnE?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXZEVZbnRyUzVUTEM0VUl0THpYSjRmOUNTdlhPQUhwV1FJazk3ZVBwcWotMVBJQnRraDgtOGpibm5lWkNmRldlV1JNZUtsOW9PUkdjOW9EUUw?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82c1NtS015REJUcTFmdzJiZC1kY0U0RUtLLUVfRWlXN0VzS2lCVlE3RzZQM1hPSC1lZXE2YVZ4VUZKZ1JaWXU2Nk5ocXhmbktabG9pbnVLVjhualFWX2hrTmhR?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZUVYekpVYnFJSVRFMUdaTHdMZGhxbzl5YzJqeVhsclJGZ3pIYXpHUzNoNjluVTJ4NWtMMUJYbUhOTnJrRGZmM2hxTTV0T2JEemVVeDRBQWhnQXBrc1Z4bmlxdEs?oc=5",
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91WER6bl83Mk4tWThkOF9ZTnFzdURyS0QtcWhLamZabURtd0hVdkxDd0FidWRNMEdBNUE2SXFMb1NsSWJYQUJuOVFPUnFKT2JoUXFfU3VmTUFqbERYQWx2ZkROOHBXdw?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZjhZOWhzMGFZRXBPcmh3QVlxcVlxOU9rYVpnN214LW4yYkRKYnFYOUJtbkxHZ21GMURvdnhhT3dtRUJHMFJUeVNPdTI3UkdWWkU2aWc5Rjc5MG9PT1lIQmxOMDIzNjRHT3JsWVl1Nk9lQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTFBLLUJTdzBfUHFJcWVrVnhfTFJMN0w3dFVpX3dqYWNQbVVHVXZ6cU9xczA3WkFUS0xUV1NjYjZyQkJaU0IxX2lGREVuV1VydGpxa2twQmJ6T2ZCTzdOc1JtYjVPaFdwcEhXeWVwUFdRdi1oZw?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NTWlEVTREeTZ0V3J5d1VBblV3Q1JiV0tqTWJUSGVJQ2MxSElWWHpVVG9lTkxKR3ctY2RDVHJUaTdWak1oS2lGSGhPbUJ6MU9CZ2xJdGY1Ui0zQy1uaFliV3c1MXprY3RDejF2eXp2WWc2WWJRSTZiOEljZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9heG82ZmNEN3JkS1hTN1ZORHM3MEtDQ2NQdXBuendlYlBZV0dpc1V4MFYxTkVkYXhLdkU0UUwwNGdNVEFLWVBkbDRQY29VSUYxRnNMUlFwNVN4WXBoVFBtTVFyQVl5ekc2T2tXUzFMQmU1cFF1dXd3a09n?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE51RTVnZmZjWFkwbU42RWxYdFZpbzl3cWZNY3A1WDhzX083ZjJHUE1PZWpobVMwMmZCdEZ3a3hwd1VxM09FQUtSdnlJUmxQdTVFRWpnQjVqbHMyNVZMQVJUaW5Id0c0dUlkUURZUE5ISmF4dk9BZlIxcWJEcmZaaHc?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QQ1hGZjVoNnNLU0otU1hNeFY2eXlETGYyVDgzNjhROWk4XzQ5ejNJM1BVeVBJa2MxNmhLbWlfNmUya0NCSFN4UzhWQ05DTHh1dHRGV21hc1VnRWc0dlh1R1U2N3NEZXBxSHRWNFVTeVAxazN6cUV0c2VYbXAxYWs?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lZWN2RFB0NnpSUE5pYjJwa3NXci1oRGJkVUVmbVVCVVNGeWZLWGJVUXR6dzZZT3dXVDZ6c21IQUZPRGlqNjQyVm13VnJWd3dBRTNsbGtrZElBenJJeVNaVmNfeUhWMzhKeDd2dkF5cklCaUVEQjhQalFKeThyZw?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalRRWWRUS0VHb2Q4Y0dhNFdWY1BzTWlqWG8yOXBwZVJtRlFOck5iZlMzcmJlTHZnRkNaZ0hNUXBrTkptb0xqU3RBSUo5V09ERzlxb095YmRmRHNZaFVYVVhUY0ZxN1E4Q0twdFhLTzA0N0lDTnpXUGl3Szc2eHVUcw?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzk1bkR5U3l3enJYS2Qza01vd1E2Sy1fUjhtZWJnR0tVMjdwMnhlcDllalZLdF9QaldXdXZrMkFkMzA5aFJTVGd2UExlWTgyRWhrN1Vad1VpcUg2SzJPRlgycDZmczRCVWxYb0gtaF9LbEtjYkRxTThPbFlIU0dLNQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFRjWWVaak1TaW03Z2lYM1FnT3hqc184N0pKY3hKOUlodkZyUWszbFdBNHpVSmIyT040RTVVM2JvWDhSUk1peE1lWFlzQktrT1VTM2RpZHVMREpTVTVCa1BzaUlFTGhsaGhTR2Ricjd5WmFyQ0lvUEpzTFhTS19fVHlFcUxjZ0F5M1VqRw?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0UtREhHdkR2UGpteWRvcVo2dXV2elRhSXNKNEhieTN5VnVyYURRQWh1Tlp2X1VDbzRRdDJsUGRaMXU2QUJZWXEwSzlSTlA2QUhaUktYNkIxMzV3bGFQcmhxZU5aRi1wOHNfV19TQ1FSeUxKTzRZMWVfM1ZRVTBWS2hyTUZlUGZKdDBWWU91QjJYb2g4ZjhF?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTlM5bTZEWktQbU9STjk1NE9iMjNpUVJaNUJXcVI1bUV3ZmxPN2p2NjQ0c2ZaQXdITlJkeDNCYkV2MjgwVjlaMjFYTnN6U2VGMHBJNDV3T1VTZ3IwTnVRcGtxdGR5djY3VldGVnVhOEg4YTI0dEUzbWJJVUFNeHZoa1RuZVphZnU3SGk4b3FPeEcxSjR1aGVsMUh5SExpNlZINVE?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHB3WDNrSi01NF8zXzUyZWdSb0U0ZUZyVlZWUF9jeVBfeHVTNkpESjFRSk1FWTk1aFZNcVl2LTRXdlpnR2N5eTRURXJMZkVRM0o5dlVSZWRuY0dVc2ZRTGRLb3M1WVZjRk54Z0doRGt2MVlDTURZaHR6LWpPR3RiT0FmU19vWWd6dE5iY3FLOWozZkNhSHJENktiRGtmc3dJM2xXSDFyOFNlM0N2b2FLWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0ZuSmdENDlES0Z4TXdvbHMwdk5IUE5jbF9IalBrbFllVEJtbWRINVFyNzBUZVZ2YjdZdk5HaUJ4dHk4eHhxRnhVREUwdkhld2hDYl9DbWlWQUhxZWQ5R2xxUFJsOHh6dDRkOHFQUWpLSnlPLUZEZXljMGdTWExQWVZKT3dtN3BYMmc2Y0JPV19BdVBtYlhlLS1henREZUViWFBEZ0ZIZ0VsTHRacTU4MzlYbDE?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUYzMzk4VjIzNzZlRW1PNkszQlQ2RjVjWk9kNnpCbVFqR0VZV3NvdnhLRXpCNVNfSVZqMTV5UjRFMnlINW1XYUthOEw0Qy1oN3A2ZllKSHVReTFUdnloNHhESGdOOEp2TTYzU2s1SWxUNFlYYk4wSlkwcGo0X0NrNEdxYTBkNVdBZ2dtaWdIZXBIc3dTYVBNOEVRVndkUjhhU3FkcmVWbXhCS3kwMUMwUTE4aExqVm1OREpQUzFwaWhRQ3RR?oc=5",
-        "https://openai.com/index/gilbert-tobin-sam-nickless",
-        "https://www.bbc.co.uk/news/articles/c3rryrryk59zo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwvg25nypmrvo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwz0k79pr8z2o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cxly4y5jzl0qo?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "mudler/localai",
-        "shadcn/improve",
-        "storytold/photocraft",
-        "we-promise/sure",
-        "zhulinsen/daily_stock_analysis"
-      ],
-      "titles": [
-        "俄乌阿布扎比和谈进入第二天：达成换俘协议，领土归属成核心死结",
-        "美众议院封杀对防长赫格塞斯的弹劾案，白宫与民主党拉锯延烧明年",
-        "驻英美军连拉双响警报：军官涉俄间谍案被捕，伊朗团伙密谋袭基地",
-        "西班牙爆发14年来首次全国大罢工，议会大选前夕社会撕裂加剧",
-        "意大利数百所学校突遭炸弹虚假恐吓，全意多城校园陷入恐慌",
-        "🧠 1. AI 大模型与工具御三家（OpenAI、Google、Anthropic）",
-        "⚡ 2. 科技四巨头（英伟达 / 特斯拉 / 华为 / 苹果）",
-        "📈 1. 今日飙升热榜（精选 3 个新锐项目）",
-        "[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🌟 今日 +960 Stars / 总 69,882 | Python",
-        "[we-promise/sure](https://github.com/we-promise/sure) 🌟 今日 +1,079 Stars / 总 12,601 | Ruby",
-        "[shadcn/improve](https://github.com/shadcn/improve) 🌟 今日 +333 Stars / 总 10,513 | Unknown",
-        "💎 2. 每日宝藏 / 殿堂级项目推荐（精选 2 个实用神器）",
-        "🌟 宝藏推荐 1：[storytold/photocraft](https://github.com/storytold/photocraft) 🏆 总 78,650 Stars | Rust",
-        "🌟 宝藏推荐 2：[mudler/LocalAI](https://github.com/mudler/LocalAI) 🏆 总 50,317 Stars | Go"
-      ],
-      "updated_at": "2026-11-11T22:32:56.142669+08:00"
-    },
     "2026-11-13": {
       "urls": [
         "https://github.com/QwenLM/qwen-code",
@@ -1619,6 +1555,52 @@
       ],
       "updated_at": "2026-12-12T08:11:18.954809+08:00",
       "sent_at": "2026-12-12T08:11:18.954809+08:00"
+    },
+    "2026-12-13": {
+      "urls": [
+        "https://github.com/BaaRai/ARTEX",
+        "https://github.com/cloudflare/security-audit-skill",
+        "https://github.com/ossu/computer-science",
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://github.com/yt-dlp/yt-dlp",
+        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/041/063.htm",
+        "https://www.ithome.com/1/041/066.htm",
+        "https://www.ithome.com/1/041/067.htm",
+        "https://www.ithome.com/1/041/074.htm",
+        "https://www.ithome.com/1/041/078.htm",
+        "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      ],
+      "repos": [
+        "baarai/artex",
+        "cloudflare/security-audit-skill",
+        "ossu/computer-science",
+        "twobirdsfly/hentai-park",
+        "yt-dlp/yt-dlp"
+      ],
+      "titles": [
+        "[加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理](https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss)",
+        "[Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)",
+        "['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)",
+        "[Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)",
+        "[Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini、Claude）",
+        "⚡ 科技四巨头（英伟达 / 特斯拉 / 华为 / 苹果）",
+        "📈 今日飙升热榜（新锐精选）",
+        "[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) 🌟 今日 今日 +1,618 / 总 Star 9,797 | TypeScript",
+        "[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) 🌟 今日 今日 +1,416 / 总 Star 86,292 | JavaScript",
+        "[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🌟 今日 今日 +1,090 / 总 Star 39,195 | Go",
+        "💎 每日宝藏 / 殿堂级项目推荐（固定精选 2 个）",
+        "🌟 宝藏推荐 1：[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) 🏆 总 Stars: 214,998 | Python",
+        "🌟 宝藏推荐 2：[ossu/computer-science](https://github.com/ossu/computer-science) 🏆 总 Stars: 213,054 | HTML"
+      ],
+      "updated_at": "2026-12-13T08:11:26.738333+08:00",
+      "sent_at": "2026-12-13T08:11:26.738333+08:00"
     }
   }
 }
