@@ -1,45 +1,5 @@
 {
   "entries": {
-    "2026-11-13": {
-      "urls": [
-        "https://github.com/QwenLM/qwen-code",
-        "https://github.com/ashhart/TensorFold",
-        "https://github.com/keeweb/keeweb",
-        "https://github.com/opendatalab/MinerU",
-        "https://github.com/pookjw/HermesEnabler",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EeHMyTWlaYThUSzNCWE1waG03UlZYdXlLOUt5WjVMX3dxUVZiSHZYamM2WW5OMHBJOWRTZ1haZ2VtSFU4YkNSWG1wNWpwZzYwVUhpV3ZGeWE?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZUXlKMV9BN1NvMy1WdnNrbmpaSWx2ZVpQN3FqRG1hZ1JOd3JNd3FyRlhVbWgtaEU3YWx6RmVGMFlSS2NhSE56WTdTdFdVWFlYV2h5Tjg5Zm1wcURvYnc?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMXJmLVF0azlqUjJrTDhER3pmdjNHRUNON0tnRnlHMUYwN1RVeEgtcjJGeFVITmVoN1c1WmdTT0RkSGF4R1c5X3VhcVNtbEtvQm5QcXJmSEJBQ09mUVBMdTN3?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zQlQzVFhleXRxUER0bm1GLTJvMXNHRjNKVVB1Yjdlb0hNaFhja1U4elVMdjJqLXlZVE1mN2RVNGpwSzFrSzFHU0NNc3MtYUQwWEoyRU9rY1lPSGltQmpwX2pfa3VIbThqSGlFQzNIVEo?oc=5",
-        "https://www.bbc.co.uk/news/articles/cr1ewpd95d21o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw7vppyr80eeo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
-        "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad"
-      ],
-      "repos": [
-        "ashhart/tensorfold",
-        "keeweb/keeweb",
-        "opendatalab/mineru",
-        "pookjw/hermesenabler",
-        "qwenlm/qwen-code"
-      ],
-      "titles": [
-        "俄美特使会晤之际“星链”再遭限速，乌军无人机拦截受挫",
-        "俄空天军高官专机突访以色列，特拉维夫成中东暗战新轴心",
-        "美国密西西比州迎历史性转折：近一个半世纪首位黑人民主党参议员诞生",
-        "乌克兰能源基础设施遭持续打击，多地供电供暖陷入极端困境",
-        "🧠 AI 大模型与工具御三家",
-        "⚡ 科技四巨头产品与战略",
-        "📈 今日飙升热榜",
-        "[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) 🌟 今日 +151 Stars / 29,604 Stars | TypeScript",
-        "[pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) 🌟 今日 +390 Stars / 1,394 Stars | Objective-C",
-        "[ashhart/TensorFold](https://github.com/ashhart/TensorFold) 🌟 今日 +58 Stars / 1,855 Stars | Zig",
-        "💎 每日宝藏 / 殿堂级项目推荐",
-        "🌟 宝藏推荐 1：[opendatalab/MinerU](https://github.com/opendatalab/MinerU) 🏆 83,564 Stars | Python",
-        "🌟 宝藏推荐 2：[keeweb/keeweb](https://github.com/keeweb/keeweb) 🏆 13,040 Stars | HTML / JavaScript"
-      ],
-      "updated_at": "2026-11-13T09:00:22.618808+08:00"
-    },
     "2026-11-14": {
       "urls": [
         "https://apnews.com/article/157d168cb7ff9cae318cbf6cecb3988f",
@@ -1601,6 +1561,57 @@
       ],
       "updated_at": "2026-12-13T08:11:26.738333+08:00",
       "sent_at": "2026-12-13T08:11:26.738333+08:00"
+    },
+    "2026-12-14": {
+      "urls": [
+        "https://github.com/AlexsJones/llmfit",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://github.com/abhinavxd/libredesk",
+        "https://github.com/herdrdev/herdr",
+        "https://github.com/sharkdp/bat",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MZi1BVzk2RUdKSkRjMjdncU1tTzV3LVhZZkFEOVB3Z0c5ekxsREJJYlNaeXBDVWhSZXJYb21aZlprODFUdk9VT2tpb0tDaFRoZXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5waGctaFA2OFpnS2MxTDF0YU1weXZmSV90Y1A3REkzZjVMcFFNZk92RG1oWG1aMWYxWWEGUW9s?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ydm9NNUtueDdla1k4aG5YQlhCc3hTUUZDbzF2Q1dmSmM3dGhfX3hEWTN6b3VQdHJBOWdQWF9EX0ZxY1l6WlJoNktvN3JjX3lEaEtUQUZaWXRzSG5FY0VQdm95ZXRsS094MGMw0gFwQVVfeXFMTkdwM1JYLUxLeFpXV1ZjbVJLR1RmRFd3cnRIdHhRbkhSS0l5cURtWHAtSVNHV05pVl9Ydmw5UkVYcnV0Y1g5YUNiYllMMm5VaGRuVnppOVlsN1JyU0NhMzRDSVdzYi0wNW1SNHJ6Z05Dag?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamVjMmU3Uk5vTFIwMTU1WVdnelVvbWVEWlcydXhmRjc4STlvR2hmS3RxZzBXajdZLWh3WTZjZGFHUUNNNDlZV0RFNFU5TkxKUVkwNnFKR1U4TTBCWTduS01VVlNPZllUdDFfYzR0OFFyQ204NjhYNm10dTlveDhFYng4ZzZWM3BSUjk5Z0FMUHJMRkF0V0RPZmlUVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5",
+        "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/041/262.htm",
+        "https://www.ithome.com/1/041/270.htm",
+        "https://www.ithome.com/1/041/277.htm",
+        "https://www.ithome.com/1/041/281.htm",
+        "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html"
+      ],
+      "repos": [
+        "abhinavxd/libredesk",
+        "alexsjones/llmfit",
+        "herdrdev/herdr",
+        "nousresearch/hermes-agent",
+        "sharkdp/bat"
+      ],
+      "titles": [
+        "习近平赴迈阿密出席 G20，中美元首年内第四次会晤将谈什么",
+        "美国众院通过中国汽车限制法案，拟将禁令延续至至少 2042 年",
+        "加拿大与印度结束贸易谈判，卡尼称多数双边关税将下调或取消",
+        "共和党拿下路易斯安那州两席，美国中期选举众院席位尘埃落定",
+        "【最新进展】塞尔维亚工厂爆炸死亡升至 14 人，数千居民仍未返家",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜据《华尔街日报》报道发布 GPT-6.3 Astra，赶上年末营收冲刺",
+        "Google｜据报在 Ultra 试点中向第三方编程智能体开放 Gemini 4",
+        "DeepSeek、Kimi、MiniMax｜与华为昇腾合作，适配覆盖训练和推理",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜据报转向芯片租赁，独立 GPU 云厂商的供给与定价受牵动",
+        "华为｜海外启动 EMUI 16 测试，菲律宾 Mate 80 Pro 首批招募 300 人",
+        "华为｜平板已支持近 600 款鸿蒙 PC 应用，微信、QQ、WPS 在列",
+        "苹果｜HomeView 27.3 接入第三方 AI 应用，使用时仍要配合 iPhone",
+        "苹果｜【爆料】2027 年筹备智能眼镜、摄像头版 AirPods 和桌面机器人"
+      ],
+      "updated_at": "2026-12-14T08:12:52.459188+08:00",
+      "sent_at": "2026-12-14T08:12:52.459188+08:00"
     }
   }
 }
