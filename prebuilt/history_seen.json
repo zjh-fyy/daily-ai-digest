@@ -1,54 +1,5 @@
 {
   "entries": {
-    "2026-11-14": {
-      "urls": [
-        "https://apnews.com/article/157d168cb7ff9cae318cbf6cecb3988f",
-        "https://apnews.com/article/6aaa6bd4991ef22eb0c3baa6961a91d1",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
-        "https://finance.eastmoney.com/a/202611143931075095.html",
-        "https://finance.eastmoney.com/a/202611143931075095.html?utm_source=openai",
-        "https://github.com/GoogleChrome/modern-web-guidance-src",
-        "https://github.com/backnotprop/plannotator",
-        "https://github.com/debpalash/VoiceStudio",
-        "https://github.com/nexu-io/open-design",
-        "https://github.com/tailscale/tailcat",
-        "https://gr.china-embassy.gov.cn/chn/fyrth/202611/t20261113_12058837.htm",
-        "https://insideevs.com/news/815473/tesla-cybercab-pricing-sales-announced/",
-        "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition/",
-        "https://openai.com/index/introducing-chatgpt-wallet/",
-        "https://www.anthropic.com/research/building-strong-safety-evaluations",
-        "https://www.ithome.com/1/026/962.htm",
-        "https://www.ithome.com/1/026/962.htm?utm_source=openai",
-        "https://www.macrumors.com/2026/11/13/iphone-18-and-18e-coming-in-spring-2027/",
-        "https://www.the-independent.com/news/uk/home-news/microsoft-nhs-government-uk-government-gmt-b3084763.html",
-        "https://www.the-independent.com/news/uk/home-news/microsoft-nhs-government-uk-government-gmt-b3084763.html?utm_source=openai"
-      ],
-      "repos": [
-        "backnotprop/plannotator",
-        "debpalash/voicestudio",
-        "googlechrome/modern-web-guidance-src",
-        "nexu-io/open-design",
-        "tailscale/tailcat"
-      ],
-      "titles": [
-        "微软全球宕机近24小时：办公软件故障，为什么能影响公共服务？",
-        "美国全国航班暂停起飞：通信故障触及航空系统安全底线",
-        "深圳APEC进入倒计时：贸易之外，数字经济与AI成为重要议题",
-        "【最新进展】欧洲确定乌克兰谈判代表组合，俄方仍未放松条件",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：ChatGPT Wallet上线，AI开始跨过“帮你选”到“替你买”的门槛",
-        "Google：Gemini 4 Hydrogen主攻快执行，Antigravity走向多模型分工",
-        "Anthropic：把安全评估本身拿出来审查，而不只是公布一个高分",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达 NVIDIA：黄仁勋离任后的焦点，转向接班与经营连续性",
-        "特斯拉 Tesla：Cybercab向部分个人用户开放购买，低车价之外还有月费",
-        "华为 Huawei：HarmonyOS 7小艺AI快捷栏再延期，别把计划当成已经上线",
-        "苹果 Apple：【爆料】iPhone 18与18e再传2027年春季登场，预计搭载A20",
-        "📈 今日飙升热榜",
-        "[backnotprop/plannotator](https://github.com/backnotprop/plannotator) 🌟 今日 +108 / 总 10,451 | TypeScript"
-      ],
-      "updated_at": "2026-11-14T08:56:12.848501+08:00"
-    },
     "2026-11-15": {
       "urls": [
         "https://github.com/JuliusBrussee/caveman",
@@ -1612,6 +1563,72 @@
       ],
       "updated_at": "2026-12-14T08:12:52.459188+08:00",
       "sent_at": "2026-12-14T08:12:52.459188+08:00"
+    },
+    "2026-12-15": {
+      "urls": [
+        "https://github.com/Alishahryar1/free-claude-code",
+        "https://github.com/Genymobile/scrcpy",
+        "https://github.com/agentscope-ai/QwenPaw",
+        "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "https://github.com/openai/openai-cookbook",
+        "https://github.com/photoprism/photoprism",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80ZGRQX1VqbE43Z0RaMEdwcGwzZEtQRWVyMEZsZkxIQXdrc0JtSExNLTJpMzJadzB5YjkzQ0ZBeE5xam5LNXhiZkVNMU0?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yQXh2ZXdKaWNTUVNXMjNGLU1jMWpvZXpmODBrSEExcGdwNDB2X3g4alJvOW8tYlpxdmlmRVNUMThDSEVsYm0zdkl2OXJHSXBPZ254anZNNlo?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11V0o4TjVscFczbXZGR2Rvc2JFVk00RHdYTy1tcXhDbThFbEg1c3dJc1A4T0FCTmgzQlE4dHhRb1pMTEJtQ01HUTVETEdKYWNvU2JJa0FQaHFfOWRXUHlmU1c1cGZSZw?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zb1dmWnZRNlZqbUpQOC1QZ3pRQUtxUkU5dzVNS29Ga2NYdnZzUE5sdGxoMWZtWVpQU1ZDVzFpZ3RNeTR2TE9rV1pZZkEtbUJwSnNrZ1pTODNXaFFobjEyOEMxNElpOFQxN3RSTUtoWnY4SEU5dHBKdzhPZ3o?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYXRzWnF5bWNpNm5QLWZKc1VxYVdDWTZvNkhfX2kydUg0a2pLTWhFeTZRN0RteHRtREstWENTYW5IZlp5dVJMVG9Md0oyV1ZiUGVGSGZldXpfZ3dVNHpxVGw1VEJfUWo2VlRac21tU1luN3NkVVR0RTJaOU9FV1drQ0dhU214Yk01VXQxdk9MNDBDLWY2X3Vscm53?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmhHWXB2T0RPc0NvWFczTE1vR1BfZGdXTkFDNUJCQzFOeWota29mUkY3bHZJaFlUcXpqQW1BSzdueEJQd1FKendiWkRTZGFVdzkwR04tRkVhTmcwTEdia1F2WVk4RmRadC0wR1g3RFJxelNsWXZHM0dLNVMtSDlhQUFmeElmN2xTS3hOa2hjSjAzTk9TMUZ2SkswTTQ1cnBpMDNiSHl6Qm40dE5oMWd6cFAyWURWQ19VaUJR?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
+        "https://openai.com/index/is-insurance-the-answer",
+        "https://openai.com/index/meet-skydive",
+        "https://openai.com/index/preserving-human-understanding",
+        "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/041/809.htm",
+        "https://www.ithome.com/1/041/816.htm",
+        "https://www.ithome.com/1/041/823.htm",
+        "https://www.ithome.com/1/041/825.htm",
+        "https://www.ithome.com/1/041/826.htm",
+        "https://www.ithome.com/1/041/827.htm",
+        "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+        "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      ],
+      "repos": [
+        "agentscope-ai/qwenpaw",
+        "alishahryar1/free-claude-code",
+        "genymobile/scrcpy",
+        "google-antigravity/antigravity-cli",
+        "openai/openai-cookbook",
+        "photoprism/photoprism"
+      ],
+      "titles": [
+        "俄方确认圣诞与新年停火安排，两个窗口合计六天",
+        "甘肃白银发生 5.8 级地震，严寒中仍有人员待救",
+        "上海百人团将赴台北参加双城论坛，上海市台办负责人首次双双缺席",
+        "以色列新内阁批准调查“10 月 7 日”袭击，问责范围成焦点",
+        "印度西孟加拉邦煤矿爆炸，逾 50 名工人恐被困井下",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜Skydive 让 ChatGPT 实时操作 Mac，语音说到哪就做到哪",
+        "OpenAI｜提出前沿研究由人掌舵，同日讨论 AI 失控风险如何定价",
+        "Google｜Gemini Agent 接入邮箱和日历，还能代打电话问库存",
+        "Google｜Antigravity 命令行工具收到异常写盘报告：约 3.5 小时写入 287 GB",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "NVIDIA｜美国参议员要求撤销部分许可，AI 算力采购再添变量",
+        "NVIDIA｜同德推出 RTX Spark N1X 迷你主机，统一内存最高 128 GB",
+        "Tesla｜Robotaxi 开始配专用超充，车队运营要算充电周转账",
+        "Huawei｜鸿蒙设备数破亿，平板买回来好不好用还得看应用细节"
+      ],
+      "updated_at": "2026-12-15T08:13:04.530904+08:00",
+      "sent_at": "2026-12-15T08:13:04.530904+08:00"
     }
   }
 }
