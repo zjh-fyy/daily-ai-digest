@@ -661,7 +661,7 @@ def _parse_trending_page(html_text: str, period_label: str, normalized_seen: Set
         row_plain = row.get_text(" ", strip=True)
         m_delta = re.search(r"(\d[\d,]*)\s+stars?\s+(?:today|this week|this month)", row_plain, re.IGNORECASE)
         delta_num = int(m_delta.group(1).replace(",", "")) if m_delta else 0
-        stars_today_disp = f"{period_label} +{delta_num:,}" if delta_num > 0 else period_label
+        stars_today_disp = f"{period_label} +{delta_num:,}" if delta_num > 0 else ""
 
         total_stars_elem = row.select_one("a[href$='/stargazers']")
         total_stars = total_stars_elem.text.strip() if total_stars_elem else "N/A"
@@ -731,7 +731,7 @@ def collect_github_trending(seen_repos: Optional[Set[str]] = None) -> List[Dict[
                     "url": repo.get("html_url", ""),
                     "description": repo.get("description") or "暂无描述",
                     "language": repo.get("language") or "Unknown",
-                    "stars_today": f"近期 +{sg:,}",
+                    "stars_today": "",  # 搜索结果只有累计星数，不能当成涨幅
                     "total_stars": f"{sg:,}"
                 })
                 existing_names.add(fn_lower)
@@ -929,7 +929,7 @@ def clean_readme_text(raw: str) -> Dict[str, Any]:
 
 def detect_asset_platforms(asset_names: List[str]) -> List[str]:
     rules = [
-        ("Windows", r"\.exe$|\.msi$|\.msix|win(dows)?[-_.]|win64|x86_64-pc-windows"),
+        ("Windows", r"\.exe$|\.msi$|\.msix|(?:^|[-_.])win(?:dows|32|64)?(?:[-_.]|$)"),
         ("macOS", r"\.dmg$|\.pkg$|mac(os)?|darwin|apple"),
         ("Linux", r"\.appimage$|\.deb$|\.rpm$|\.flatpak|linux"),
         ("Android", r"\.apk$|android"),
@@ -982,7 +982,7 @@ def fetch_repo_live_info(full_name: str) -> Dict[str, Any]:
             "tag": r0.get("tag_name"),
             "published_at": (r0.get("published_at") or "")[:10],
             "is_prerelease": bool(r0.get("prerelease")),
-            "installer_platforms": detect_asset_platforms(asset_names),
+            "asset_platform_hints": detect_asset_platforms(asset_names),
             "asset_count": len(asset_names),
             "release_notes_excerpt": clean_html_text(r0.get("body") or "", 400),
         }
@@ -991,10 +991,10 @@ def fetch_repo_live_info(full_name: str) -> Dict[str, Any]:
             info["latest_stable_release"] = {
                 "tag": stable.get("tag_name"),
                 "published_at": (stable.get("published_at") or "")[:10],
-                "installer_platforms": detect_asset_platforms([a.get("name", "") for a in stable.get("assets", [])]),
+                "asset_platform_hints": detect_asset_platforms([a.get("name", "") for a in stable.get("assets", [])]),
             }
-    else:
-        info["latest_release"] = "无正式发布版本（没有现成安装包，通常需要自己从源码部署）"
+    elif rel_resp is not None:
+        info["latest_release"] = None  # 请求成功但没有公开记录；请求失败时不写此字段
 
     readme_resp = http_get(f"{api}/readme", extra_headers={"Accept": "application/vnd.github.raw"})
     if readme_resp:
@@ -1014,23 +1014,19 @@ def build_hard_facts(info: Dict[str, Any]) -> List[str]:
     age = info.get("project_age_days")
     if isinstance(age, int) and age < 30:
         facts.append(f"仓库刚创建 {age} 天，属于早期新项目")
-    badges = " ".join((info.get("readme") or {}).get("badges", []))
-    intro = (info.get("readme") or {}).get("intro", "")
-    m = re.search(r"\b(early alpha|alpha|beta|experimental|preview)\b", badges + " " + intro[:400], re.IGNORECASE)
-    if m:
-        facts.append(f"README 标注为 {m.group(1)} 早期/测试阶段")
-    rel = info.get("latest_release")
-    if isinstance(rel, str):
-        facts.append("无现成安装包（需命令行/源码部署或直接在线访问）")
-    elif isinstance(rel, dict):
-        stable = info.get("latest_stable_release")
-        platforms = set(rel.get("installer_platforms") or [])
-        if stable:
-            platforms |= set(stable.get("installer_platforms") or [])
+    if "latest_release" in info and info["latest_release"] is None:
+        facts.append("已成功查询 GitHub Releases，但列表中没有公开版本记录；目前无法据此判断软件是否可直接使用或如何安装")
+    for release_key, label in (("latest_release", "最近发布"), ("latest_stable_release", "最近稳定版")):
+        release = info.get(release_key)
+        if not isinstance(release, dict):
+            continue
+        tag = release.get("tag") or "版本号未提供"
+        date = release.get("published_at") or "发布日期未提供"
+        status = "预发布版本" if release.get("is_prerelease") else "正式发布版本"
+        facts.append(f"{label} {tag}，{date}，{status}")
+        platforms = release.get("asset_platform_hints") or []
         if platforms:
-            facts.append(f"提供现成安装包平台：{'/'.join(sorted(platforms))}")
-        else:
-            facts.append("Release 中暂无桌面安装包，通常需命令行或包管理器安装")
+            facts.append(f"Release 附件文件名出现这些系统标记：{'/'.join(sorted(platforms))}；仅凭名称不能确认是普通用户可直接安装的软件")
     return facts
 
 
@@ -1074,7 +1070,7 @@ SYSTEM_PERSONA = (
     "【文风双红线】："
     "1. 戒掉否定式说教体与律所免责腔：严禁扎堆使用“不是…而是…”、“不只是…更是…”、“A不等于B”、“不能据此推导出…”、"
     "“不宜把…理解为…”、“需要分开看/不能混为一谈”这类杠精式否定句和空洞车轱辘话；"
-    "2. 戒掉偷懒简写：去官腔绝不等于缩水！要用直白、克制、有穿透力的正面陈述，把「发生了什么、背后的利益博弈与来龙去脉、真正带来什么影响」讲深讲透。"
+    "2. 新闻讲清发生了什么、为什么、有什么影响。GitHub 项目用短句，第一句就让没写过代码的人看懂这是个什么东西、能拿它做什么。"
     "必须按顺序完整输出三大板块，严禁截断，严禁输出任何编读说明或免责声明。"
 )
 
@@ -1142,10 +1138,10 @@ def build_digest_prompt(
 2. **彻底戒掉“否定说教体 / 杠精句式”**：
    - 全文避免使用 `“不是A，而是B”`、`“不只是…更是…”`、`“A不等于B”`、`“不能据此认定/推导出…”`、`“不宜把…直接理解为…”`、`“需要把X和Y分开看”` 这类立稻草人反驳的说教句和免责套话。
    - 直接用正面陈述讲清事实、边界、逻辑和看点，不必反复替读者“纠偏”。
-3. **写足干货与背景，严禁两句话敷衍**：
+3. **板块一、二的新闻写足干货与背景**：
    - 数据底座里有数字、型号、时间线、各方表态的，全部用上，结合你的背景知识把来龙去脉和真实影响讲透，不要只做标题复读机。
    - 严禁凑“后续值得持续观察”“引发多方热议”这类正确的废话；如果某条原始快讯实在极短且缺少细节，就干脆挑底座里更有料的新闻，或利落交代核心动态与直接影响。
-4. **标题直白有信息量**：小标题直接点出“谁做了什么 + 核心看点/冲突”，让人扫一眼标题就知道值不值得细看。
+4. **新闻标题直白有信息量**：小标题直接点出“谁做了什么 + 核心看点/冲突”，让人扫一眼标题就知道值不值得细看。
 5. **严禁元说明**：导语之后直接进板块一，绝不输出“依据数据底座整理”、“未联网核实”等任何编读说明。
 
 ---
@@ -1179,18 +1175,19 @@ def build_digest_prompt(
 - **选品原则（打破信息茧房，同时对人负责）**：
   - 优先看真实热度与高分口碑，不局限单一赛道；同时参考上方【读者画像】，优先把 AI 提效、音视频处理、桌面效率、跨设备协作、有趣好用的工具选进来，**纯底层程序员轮子/开发框架在今日飙升榜里最多选 1 个**，避免满屏都是非开发者完全用不上的代码库。
   - 黑名单铁律：近 {HISTORY_KEEP_DAYS} 天推过的仓库一律跳过；同一天两个榜单避免选同一个作者/组织（owner）旗下的两个项目，保证视角多样。
-- **清爽高密度写法（告别 6~7 栏繁琐填表，但绝不缩水成干瘪一句话！）**：
-  - **不要**列出 `📌 一句话说清`、`💡 打个比方`、`🎬 平时能怎么用`、`🚪 上手门槛`、`⚠️ 提前避坑` 这类密密麻麻的填空小标题！
-  - 每个项目标题下面，统一用 **「2 个流畅自然短段 + 1 行专属判断引用栏」（共 220~280 字）** 写透：
-    1. **第 1 段（讲人话、讲透亮点，约 110~140 字）**：用顺口的大白话加一个自然的生活类比，直接说明它是干啥的、能解决什么具体痛点、凭啥这么火（高分口碑榜顺嘴和同类常见软件比一句优势与差异）；遇到非提不可的技术词（如 MCP、Docker、SDK、CLI），首次出现用括号带一句人话解释，绝不照抄英文简介。
-    2. **第 2 段（说实话、落门槛与避坑，约 80~100 字）**：严格依据 `live_info` 和 `hard_facts` 把实在情况交代清楚——有没有现成的 Windows/桌面安装包直接装、还是网页打开就能用、或者得敲命令行/配环境；如果是刚建几天的新项目、标注了 alpha/beta 测试版、长期没更新、或者有显卡/系统限制，**如实自然写进这段里，绝不美化淡化**，禁用“神器、吊打、完美平替、丝滑”这类吹牛词，资料没写的不脑补。
-    3. **底栏 1 行（独立引用块，唯一标签）**：结合【读者画像】（Win11、RTX 4060 8GB、16GB 内存、iPhone + 鸿蒙平板及现有工具栈）给一句直白实在的落脚结论：
-       `> **对我有用吗**：✅ 值得一试（或 🤔 先观望 / ❌ 跟你关系不大）—— 用一两句大白话直接说清和你手头设备/工作流的关系。`
+- **每个标题下写一小段事实，再单独给一句建议。合计约 80~140 字，能讲清就收笔。**
+  - 第一句加粗，直接说清给谁用、是什么、能做哪件具体的事。不要用比喻开场。把“提升效率”换成具体动作和结果，技术词能换成普通话就换，必须用才简短解释。
+  - 接着用一两句讲怎么用。软件举一个从操作到结果的例子，点明是打开网页、下载安装还是要自己搭建；教程说能学会什么；代码示例说能照着做什么、需要什么基础。别给教程报安装包、给示例库编成品功能。
+  - 事实只取自项目描述、README 和发布资料。只提影响使用的限制；没有发布记录、附件名里的平台提示、文档中孤立的 beta 字样，都不足以断定安装方式或项目成熟度。优先挑用途明确的项目，关键条件查不到就直说未确认。
+  - 建议另起一行：`> **对我有用吗**：✅ 值得一试 / 🤔 先观望 / ❌ 跟你关系不大 —— 具体理由`。三选一，说明何时值得用或为什么能跳过。读者画像只用来给建议，别把设想写成已有功能，不强扯设备和剪辑。
+  - 写法示例（虚构，仅示范，不加入榜单）：
+    **这是给视频作者用的网页工具，能把字幕文件转成纯文字稿。** 打开网页，选一个 SRT 字幕文件，就能复制去掉时间码和序号的台词。
+    > **对我有用吗**：✅ 值得一试——把旧视频改成图文时，能省掉手动删时间码这一步。
 
 - 固定分两个子部分输出：
   1. `### 📈 今日飙升榜`
      - 从 `raw_github_trending` 中挑 **3 个**项目。
-     - 标题格式：`### 序号. [项目名](链接) 🌟 涨星数 / 总Stars | 语言`（如 `### 1. [owner/repo](链接) 🌟 今日 +2,406 / 18,500 Stars | Python`）。
+     - 标题格式：`### 序号. [项目名](链接) 🌟 涨星数 / 总Stars | 语言`。涨星数原样使用 stars_today，保留今日、本周或本月，空值只写总数。
   2. `### 🏆 高分口碑榜`
      - 从 `raw_github_classic_gems` 中挑 **2 个**星数高、口碑硬、公认好用的高质量项目。
      - 标题格式：`### 🏆 序号. [项目名](链接) ⭐ 总Stars | 语言`。
@@ -1198,7 +1195,7 @@ def build_digest_prompt(
 ---
 
 ### 📱 篇幅与完整性把控
-- 整篇控制在信息充实、手机上 3~5 分钟读完最舒服的体量（全篇约 8,500~11,500 字符），三大板块务必全部完整写透，不截断、不注水。
+- 三大板块完整输出，适合手机扫读。全篇不超过 11,500 字符，不设最低字数，不为凑篇幅扩写项目介绍。
 """
     return prompt
 
@@ -1576,25 +1573,26 @@ def generate_fallback_digest(
     lines.extend([
         "## 🔥 板块三：GitHub 开源项目寻宝（今日飙升 + 每日宝藏推荐）",
         "",
-        "### 📈 今日飙升热榜（新锐精选）",
+        "### 📈 今日飙升榜",
         ""
     ])
     for i, repo in enumerate(github_projects[:3], 1):
-        stars_info = f"🌟 今日 {repo['stars_today']} / 总 Star {repo['total_stars']}"
+        delta = (repo.get("stars_today") or "").strip()
+        stars_info = f"🌟 {delta + ' / ' if delta else ''}总 Stars {repo.get('total_stars', 'N/A')}"
         lines.append(f"### {i}. [{repo['name']}]({repo['url']}) {stars_info} | {repo['language']}")
-        lines.append(f"- **💡 这项目到底是干啥的？**：{repo['description']}")
-        lines.append(f"- **🎯 解决痛点与好玩在哪？**：近期爆发式增长，开箱即用，提升日常工作流与开发生产力。")
+        lines.append(f"**项目简介**：{repo.get('description') or '项目简介暂缺。'}")
+        lines.append("> **对我有用吗**：🤔 先看 README 确认用途和使用门槛，再判断是否值得尝试。")
         lines.append("")
 
     lines.extend([
-        "### 💎 每日宝藏 / 殿堂级项目推荐（固定精选 2 个）",
+        "### 🏆 高分口碑榜",
         ""
     ])
     classic_to_show = github_classic_gems[:2] if len(github_classic_gems) >= 2 else LOCAL_CLASSIC_GEMS_FALLBACK[:2]
     for i, gem in enumerate(classic_to_show, 1):
-        lines.append(f"### 🌟 宝藏推荐 {i}：[{gem['name']}]({gem['url']}) 🏆 总 Stars: {gem.get('total_stars', '高分神作')} | {gem.get('language', 'Universal')}")
-        lines.append(f"- **💡 这是个什么神器？**：{gem.get('description', '')}")
-        lines.append(f"- **🎯 为什么强烈推荐 / 你能拿它干啥？**：经久不衰的殿堂级高星开源利器，功能强大、稳定可靠，日常装机必备。")
+        lines.append(f"### 🌟 宝藏推荐 {i}：[{gem['name']}]({gem['url']}) 🏆 总 Stars: {gem.get('total_stars', 'N/A')} | {gem.get('language', 'Universal')}")
+        lines.append(f"**项目简介**：{gem.get('description') or '项目简介暂缺。'}")
+        lines.append("> **对我有用吗**：🤔 先看 README 确认用途和使用门槛，再判断是否值得尝试。")
         lines.append("")
 
     return "\n".join(lines)
