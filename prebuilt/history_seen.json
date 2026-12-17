@@ -1,51 +1,5 @@
 {
   "entries": {
-    "2026-11-16": {
-      "urls": [
-        "https://github.com/Alamofire/Alamofire",
-        "https://github.com/Tencent/LoopForge",
-        "https://github.com/alibaba/open-code-review",
-        "https://github.com/ansible/ansible",
-        "https://github.com/google-labs-code/stitch-skills",
-        "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fWU80UkhvdURwNGppNXhTclIwTXpjMHN0VnY1eTUzRVdKMTducVhMc3g3SlJQQkFwYWlqeVloVjc3S0VFeWVDQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mbjF0U1haX05VQkRYOXBzSGFnQlNxYWNvdTgyVERmSExWc01EdlR5SnU4b3BCUjR1WG1SamZSSjVoN19kenMwQVN0R18?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHeTFKZ0NySWhLdXF5bXRNLU5MOHJUUU9WcTVwOGFOc2xNaEstLVp6cy1Ia3BKTzJFczNBY2NOTW56SHJIWXRzY2UxY2NhQmJnQUgtZG5MemVpOG5XcWtUdjhWUzRjbjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkdkwxNTFicGVhZVFianpjcDA3OWdVdVNNNHowdzRMZW9LaXV5TW5qM3RQYmczRUR1bE1yYUFBMHl2cmZrNUNIOVJFZVhfUWhfMDlDazdoSnV6aU0yRmU5YkQzM3l2c2lGa1FJ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUI2N2tMVm9aU2d4SWNfV1RPbEN1R21pOVI5Vnh6UmlETjUwT3ZLTUY5amxTTW5sNXpKTjd5ZE9mcU5BdVllUDVXN1pMZk5QN0l3MVRTUFcwYWlURlJkZ1Q1UW9wVWNoNEtLQ2ptRXMxWTJmaFVsYjFTV3VLZjRFMUNMNA?oc=5",
-        "https://news.google.com/rss/articles/CBMingJBVV95cUxNVjJKRThIRnJiTkxmT2NTMlJKbjhMWXhOSlhVcWRDUFNwYXRwUUlwRzJYZ1lJWFpqOVk0RUFqTFRtdmY3cVNscUxMRDVyVFFnLUxfdFoxX29KeW1iODB1d0cwVlVObjlIU3RvaUdDMFpJUzd5OXhfZUZCWkhKZkFRMEl6M3o2S2tIbkVVdngzVE5wcDR2d0Q4eWFqVXZScGlPQmFTTTNsdExXNWNDZXlXdF9UQ3ZfX3lweU1aMU9FOWthV1pYNEJabUNvb0Fna2dnM000dUdJbEFTOWU4UHhtZTExU1VqSi00V2EzUWwyemk3R3FlN3pEeWo1Uy1nU0V5ODhSMlh0SG1pMXpZS2FYLUJ1V1FtLTZDSnFOS3RB?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2l4Um1YM2twQVJtbnhlS25sVTN6cV92RmJPMzZEOEZtT2h1UnhMTkVLYXhTamJCd1g0OVJMakFyUHpPaVJfU1FCRmdZRjdpMi1SUkkwNmYyc1l1d1BpdWx0UW9vX0NsZE4tektvaGIxZndXYURMcVFaZlZ2UkZpckhyai1xbEJmRGZhdHdyWTNlU0hVSUNWX2owUTBQY2lLUUFieVBtYXppV0lscVFBbXdMRmxhbC1kd1hoRk11LUhxSEdD?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3UyZjZ1cldRQm96REJfQ2QyeTB2MnJ0cEFNM0xBR0x5SjBWRVVYZ0Foc1BQUGRZcDZpUDc0b2FsSnZvZDRjQ3c3UVpzMVVnVVNWZTlvNGZ2LUtRa191dDVYQXN1Y0JCNURBYWNZakx0ZzI0OHdhSzdhdXhZYXNYbUxHdG8tVmIzcHlzaklfaU1WTkhvTVJONnlsczdUMjFOUjBsa1FGSGZaZVNCUkFXVTNJRWMtcjFMdV9xNTlQSjA2cGZGU1E?oc=5",
-        "https://www.bbc.co.uk/news/articles/c3rrg9xgqlwpo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqrkg4r6mg7xo?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "alamofire/alamofire",
-        "alibaba/open-code-review",
-        "ansible/ansible",
-        "google-labs-code/stitch-skills",
-        "tencent/loopforge"
-      ],
-      "titles": [
-        "加沙拉法旅指挥官身亡，军事打击的政治后果仍待观察",
-        "约旦教堂枪击案三人被判死刑：司法回应之外，还有社会修复",
-        "韩国税务资格考试高分者承认AI作弊，考试制度迎来新压力",
-        "DRAM价格合谋诉讼继续推进，但“进入审理”不等于“已经违法”",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI｜ChatGPT Wallet：从“帮你选”走向“替你买”",
-        "Google｜Gemini 4 Hydrogen进入GitHub Copilot，竞争继续向工作入口迁移",
-        "Anthropic / Claude",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达｜黄仁勋离任相关报道持续发酵，焦点落在“关键人风险”",
-        "特斯拉｜Cybercab开放私人用途预订，“买车”不等于拥有无限使用权",
-        "华为①｜Mate X8进入预热阶段，先看产品定位，不急着追参数",
-        "华为②｜MateBook Fold S出现预订消息，最高32GB＋1TB",
-        "苹果｜老款Apple Watch收到watchOS 26.6.1，安全维护比新品传闻更实际",
-        "📈 今日飙升热榜"
-      ],
-      "updated_at": "2026-11-16T07:56:21.061743+08:00"
-    },
     "2026-11-17": {
       "urls": [
         "https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda",
@@ -1631,6 +1585,66 @@
       ],
       "updated_at": "2026-12-16T08:12:33.306058+08:00",
       "sent_at": "2026-12-16T08:12:33.306058+08:00"
+    },
+    "2026-12-17": {
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://github.com/aquasecurity/trivy",
+        "https://github.com/hacksider/Deep-Live-Cam",
+        "https://github.com/openai/plugins",
+        "https://github.com/punkpeye/awesome-mcp-servers",
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05LTRCaGl2SjZETURXWWxsbFhIMmN1ODBIRmhsb0dOMkhNOUxtR1hhaGs0c25heVZ4aWx6ZUsxaUZTel9SOVhJbmU0eERQNkUzc2NZaV9SYURCV2Y0UDlvYg?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZlYtY0c3Qmgzc1ZhTnd2bC1sVWJYYzBhV3d4X2V3Z1J4TWJwMW5VcGttcl9udnViYzBKRGM4WkFyRGZ5ZldZZE5DQ3Z0WUttdTQ4Sy15N1VJdm8xYXBYNA?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yaWQ1Y2Jna0V4blJKeXlLQU9rYWZYRXpmTXQ3R3FIUkd6dGx5ZzlUcFRZd1paeVM3bVAwRVptbzYtby1LRjZTYkZkdUpVOVBLRjR1WG9CX1B5RE5TX3RMSGlXYWc?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemhYZ1JzeWxkZjM1VzBGT3pxWlRhbEZwUE4yOXVxdkVzUktRejlsYlZhMWQ1bXNQNVNvTDdBLWR1a1JkSkVpMEY0NlNyT0MySGJ2QmsxMlhPSlBmMkJDQW9KaTZ5bk9ySTRJeTN1andhWEk5bVhxeE9rM2c5X1hwbDN5aUppQm1GbW1Ra1ZPb2RtREdGcjR0RGUzZjI2TlJNWXAtQkJBVjBQZW9CS3kwSllB?oc=5",
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/043/180.htm",
+        "https://www.ithome.com/1/043/187.htm",
+        "https://www.ithome.com/1/043/190.htm",
+        "https://www.ithome.com/1/043/192.htm",
+        "https://www.ithome.com/1/043/194.htm",
+        "https://www.ithome.com/1/043/195.htm",
+        "https://www.ithome.com/1/043/196.htm",
+        "https://www.ithome.com/1/043/201.htm",
+        "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+      ],
+      "repos": [
+        "aquasecurity/trivy",
+        "hacksider/deep-live-cam",
+        "openai/plugins",
+        "punkpeye/awesome-mcp-servers",
+        "shanraisshan/claude-code-best-practice"
+      ],
+      "titles": [
+        "【最新进展】中美元首晚宴释放芯片合作信号，出口许可细则仍待公布",
+        "【最新进展】俄乌两天交换逾两千名战俘，美国两名特使到场",
+        "以军炮火击中戈兰高地联合国阵地，四名尼泊尔维和人员死亡",
+        "古巴宣布圣诞节前释放逾 700 人，实际获释人数仍待确认",
+        "美国最高法院将审查特朗普诽谤案，原判赔偿约 8,300 万美元",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜据报讨论 2027 年 2 月底最早递交 IPO 文件，银行对加授信有保留",
+        "OpenAI｜智能体要做得更易用，德国电信先把实时翻译放进电话",
+        "Google｜Gemini Live Duplex 1 可边看边听边说，支持双向打断",
+        "Google｜据报与 FTC 达成 10 亿美元和解，学校可选无 AI 聊天搜索",
+        "Google｜Gemini Titanium 面向安全团队，最强能力实行审查准入",
+        "Anthropic｜与多家模型厂商面临州级诉讼，原告寻求叫停前沿 AI 开发",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜股价较 10 月底跌约 45%，SpaceX 据报与博通开发自用芯片",
+        "特斯拉｜欧洲辅助驾驶获批，加州无人驾驶测试仍在申请"
+      ],
+      "updated_at": "2026-12-17T08:18:35.935781+08:00",
+      "sent_at": "2026-12-17T08:18:35.935781+08:00"
     }
   }
 }
