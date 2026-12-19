@@ -1,54 +1,5 @@
 {
   "entries": {
-    "2026-11-18": {
-      "urls": [
-        "https://github.com/CISOfy/lynis",
-        "https://github.com/affaan-m/ECC",
-        "https://github.com/getarcaneapp/arcane",
-        "https://github.com/obra/superpowers",
-        "https://github.com/zardus/ctf-tools",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0p5RXctRUhTQzMxTEdQYnJxaVozUkFlQmJOSEJrQjVfeEdrdDJBcExkcmhEUGpoZTN0dXo3dVhxajVwWlpWdVAyRzNDUTBEdi1rekFrT0l3VlgxMFVic1c1ZG9fTVpaVEh0UzAtOUdGRmtVSDdHdHpHRzRiWGY3QUVndjItemljNG8wZVJrNWo3azFrWTVHQmtWczhTcDdGblJmbjhiOFEyS0pULWNQSG9MVkNLVzhJTjBFaUtGaE16UFA0d1c2YzMtX3Z4Tkdm?oc=5",
-        "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpUXNxRGhwRTd2WlJQcFJsTmItRzd6VnZsNGVlb210d2JKandScGVpaHd3alhQd2EyZDFmVTdjcjVMc3U0cjZQZzJEdS1EZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jbGpyb01OTmFvLXR0TGpqcEQ1bkYzcTBRRkczYkpmazhlaTY3WTZ1WVotQVEyRFdpbXVWV01mRm9JQ1g5aUVQek5LRHV3SjZPVWtUdlhjM3o4UFk0ZklOQzdB?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Kc2VnajBqd2NXLVhqT0M2UHQzSWk5VTZ1Wkc0YThPUVVFN1pmZ1NOX0RLLWoycks3T2ZYX1NnZ0ZHYjdkN0ZPbXRISERvLVg3bXNoSnhxdjB0VFRCT2xMUUpwZGxxZEU3b0xJZ1RLcGtsRjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dDBZQUpzcHZreTMtTDUxTGhmTkhWVFBMdkNFMFByWTh4aWZ5MXpxMlFqc0JQZVVVdTRURUljaUtZZ0tPYTRUUnFIa0d6ak8tR3FlRndPVGo4TEJOZ0t0Y01LVlJkS3VxUDZpUU1LLTg?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0NKQ3hBS3MxVlR3d1RibmNJV0JWOHZfUzlUZUhBdUk5aHZ5cEZPNnVVVGNZcUM3b3I5c2s3MmhmLXdwbklkeUpNelpOSG8yMncwLUwwVXNOUHRnNlI4WXZ1bkRaa0ZkTFZZSlRWaFRmTGpadUxobDg3MlFSeVh6aHNLa19WWjlxTkF5ZQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjl2b0tzT1ROT2plV1p5RHhQd3hXOEJKRFhOZ1ItZExOQV9oVGkzTU9tcEEyTXhjNHRKQVExRTNRdEtlY24zUFhmS0h0c21FUVVrVVh0NGF2SXFmdm1wcmVRLUlCcG5CMGRIZklSdVBkVElkS3lwRF9LaGg4YzU5b0dsZXlveWxSNzhGYzJlZmRSRkhvUWZRTHB3?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbms1SXczRV9hTXpBeUV0VjROUlF4VG9NQ3o1OUpMS1lVT0pFOWgzV1hPMnAxMGRUVGRjUTJ4T0JfZFkyWXJ2anZNQnBCT0pibVkydkJnal91d1BmbExzdHF1MjdUYWRDRlBydU0wVmRHbEw4WE9JcGVRM3JHMl9lWVNFMzhTY2h3MHZPMTFDNVBQRG9xMFNNTnFQZzR1cDVMNTR3?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzVoTDBKTEpPYWdHVlhXOFdqd3Z2bUNtb3Vkbnp5NHlSMW1HOUR0d0VnWmtBVDdHQjdiUklzcE5kTWV2RllEcFRQVHZCWkp5b1hEVHc1bDFDZWtHQks4OGlWeE5oa0NxV0xpcnJha29OTldUTmVYNldkaHdSb1JFY19vSTFQYjlndDJidTQ2MTk0Nmd5Wkxyd0lVRWI4TW5wNXJRVkp0Sk1sWWs?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa01kNklOVVFtVHM5aTFrWTB2TXJPX19IckFoYkdxQnNEd3ZoaHVlVmJtNUxGWFZiV09NcHFXNjlYV0doX1F5eWdzMjU1dDRtb21BRlh4TDhXejRoSzlKSHFvZHBNODlkT001UkZvaVAyMHN0NG9VNXlLMV81TXM1dXJtYndUcE9ReGRuR2h3bS1Zenl4d182RjViSWx6Q0RrTUl3V05OQXpDWU5I?oc=5",
-        "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-        "https://www.bbc.co.uk/news/articles/cm2kl50vkwkdo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw8085rykkmgo?at_medium=RSS&at_campaign=rss",
-        "https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down",
-        "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html"
-      ],
-      "repos": [
-        "affaan-m/ecc",
-        "cisofy/lynis",
-        "getarcaneapp/arcane",
-        "obra/superpowers",
-        "zardus/ctf-tools"
-      ],
-      "titles": [
-        "美国高密级通信网络故障：数字基础设施也是国家安全底盘",
-        "以军被曝将350万张照片上传亚马逊云，商业技术卷入监控争议",
-        "俄罗斯军机坠毁，机上19人全部遇难",
-        "校园禁手机出现成绩改善信号，但“禁用”不是教育万能药",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：GPT-6.2 Astra、Sol发布，官方进步与用户体验出现分歧",
-        "Google：机器人模型提速，Gemini继续从“回答”走向“办事”",
-        "Anthropic：IPO后的股权结构成为焦点，云巨头与模型公司绑定更深",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达：财报强劲，但黄仁勋回归被拒，监管消息另添变量",
-        "特斯拉：Cybercab的商业模式，开始接受“长期账单”审视",
-        "华为：Mate X8外观继续揭晓，折叠屏不能只看“大与薄”",
-        "苹果：27.3测试版继续推进，国行iPad、Mac出现AI体验入口",
-        "📈 今日飙升热榜",
-        "[getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) 🌟 今日 +618 / 总 9,366 | Go"
-      ],
-      "updated_at": "2026-11-18T10:25:41.492372+08:00"
-    },
     "2026-11-19": {
       "urls": [
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
@@ -1648,6 +1599,65 @@
       ],
       "updated_at": "2026-12-18T08:13:19.708183+08:00",
       "sent_at": "2026-12-18T08:13:19.708183+08:00"
+    },
+    "2026-12-19": {
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://github.com/Graphify-Labs/graphify",
+        "https://github.com/Leonxlnx/cinetic",
+        "https://github.com/fastrepl/anarlog",
+        "https://github.com/obra/superpowers",
+        "https://github.com/puppeteer/puppeteer",
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fUVNJQ1VwRDFYRWZXVnJHSVZqRjZfQVpwNUM4elpMSkQtZExNV3U3OG9uajRFcTl1QkdpVlYzQkdUUUlMQ1VybVI4VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CWUl6a3IxZVJtUjg3UHVhZktjNllTQk9xbWgwQkJOVl9kOWxsN2l3V1lOR1hPU3JvU2lTNjh6R29zajJkSlRrdg?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DbXFveUszb3lwVTZtZUVhamVvVjhmX0lmNnJ4RjhyaFgtVV9DT1ZjTmpjckV1VkVEcUVBMTB0NVpRWkw3aTJHM2dLX3N1dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmSEdrMGxTZ2pRaWJVdUt5ZVlXQVMtVGU0RzVrSEdoS1E5Z1c2bzU2b01lcW45ZHJEbjVUb0gxSnVrT3dQSEs2cHNjWExxTzZfcHUtY3RVTFRxeUJw?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEZqNklTcnF2YUphcDFEdlhzNTNQdldnRFdPeGNtWHR2WDh4MjlnUkhOVGZzOGJ2S3k4MzI4dWFUSGRubXhhZk5uU2FwYWpzbzQwdFpzeGk4N1JHbGJoT2FCTXJhc2twVW5VREpsLVBVT0FIU1hRNWNXa3o5STZWbFoxaENUR2szMnVIcGh3?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkdvY2xtdjYxVkFjTENodU9FTHNyNjhMUUxuZDJqX2RNR0Z3MnNYQjdxVG8xNFhDZFdEbFVJSE53NHVuWnB1MGRBRWp3anFta2hhVFBKOXI1aHVsaTk3NkN3TENfblU1YlRoYVUxVGZrOTJzY1JHQ29YaEUzbG1CeFJyb1BJNzQtVnBvNWY0Zi1IRExVMDQyU1N1bmJyMEs5d1BMemczdmc4dXFMT05hTA?oc=5",
+        "https://openai.com/index/faster-inference-with-etched",
+        "https://openai.com/index/how-we-built-intelligent-ui",
+        "https://openai.com/index/human-oversight-of-ai-research",
+        "https://openai.com/index/introducing-gpt-live-1-2",
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/044/343.htm",
+        "https://www.ithome.com/1/044/345.htm",
+        "https://www.ithome.com/1/044/346.htm",
+        "https://www.ithome.com/1/044/347.htm",
+        "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+        "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      ],
+      "repos": [
+        "fastrepl/anarlog",
+        "graphify-labs/graphify",
+        "leonxlnx/cinetic",
+        "obra/superpowers",
+        "puppeteer/puppeteer"
+      ],
+      "titles": [
+        "美国国会通过中国汽车禁售法案，期限至2042年",
+        "美国人口增速创纪录新低，迁出首次超过迁入",
+        "德国大幅扩张情报机构权限，监督边界成焦点",
+        "俄方称克里米亚大桥遭乌方打击，铁路一度停运",
+        "智利致死山火案宣判，7名被告获刑20至38年",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜测了94名研究员：最重要的 Codex 决策题，作答正确率为51%",
+        "OpenAI｜GPT‑Live‑1.2 加入双向实时视频，边看边听边回答",
+        "OpenAI｜Skydive 语音操控登陆 Windows，Plus 限时开放试用",
+        "OpenAI｜ChatGPT 智能界面采用统一回复格式，由各平台原生绘制",
+        "OpenAI｜用模型优化 Etched 芯片，28小时跑到单项估算上限的97%",
+        "Google｜Gemini Helium 上线，编程成本和等待时间一起压",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "NVIDIA｜据报道，英伟达要求 AI 云商审查下游客户",
+        "Tesla｜Cybercab 在得州发生碰撞，纽约另行收紧无人车测试"
+      ],
+      "updated_at": "2026-12-19T08:12:56.214772+08:00",
+      "sent_at": "2026-12-19T08:12:56.214772+08:00"
     }
   }
 }
