@@ -1,53 +1,5 @@
 {
   "entries": {
-    "2026-11-19": {
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-        "https://github.com/HKUDS/CLI-Anything",
-        "https://github.com/astral-sh/uv",
-        "https://github.com/bojieli/ai-agent-book",
-        "https://github.com/google-research/paper-orchestra",
-        "https://github.com/hiroi-sora/Umi-OCR",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wSGR2TVU4VlFaQUpkUF93R1pfLVJFeWNxUEhueUk3VmtQb1ptQVRzU3lieUVoZnd5WFpGS0o5c0I0eEw5NFVxcw?oc=5",
-        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jMUcwNlc0WHV3M1dmQndjTVB2MnZOUUxRcUFvNUxqb19UY2NfU3pITGpTMmV4VDNrV2dEMjJhZ19CSDV3ZUZlanVuUE8?oc=5",
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTdVJhYmtvOGoxY3hOa2l0T3ZoalZVQ2gyM2gyUkJFQTg5ZHFLSU5tQkdSVkZlSzZSRjdObUtnSzhqUXhRdzF5ZjhrSkhTWW5iREpTd2FUQVBjOXlLN2phSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmSzJNQU1rYmtKZTBxOGVGcklhRVNtMFBZbVBNYjZBNi1DcXp2dDlLcFNXWXozUzFTTkhEYlZGSmtNSDU4Z2FMLWhDMEpCakFlbzc0NWJDVjRWVWpyZmpFTk50Um1aZUdYdUhJTkx6LWZ4T3NMUHdTTUlPam5Fbjg?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlpzOHRCSVQzSjZNY2MtcFd1bTJkTGdkeUdhTThGb3JwVG5SdVM4aExOdlpVci1iZFZzcVkyanhicDg0dXNiZm8xdmhsUDB3S1JadHU5dzBMNGFNTWFZUVR4Z2lUTXVUcjgtR1d0VFVLek1KeG1pb2xYZUdpU2hqRW53TnFWeWNq?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEdXU1cwclpNNWdVcElLeGpLck96dXJrbUk2YkRCMXR5ZGRDT0w0OFI3cFJaZ2wzdTd6SlBMUEY2R3hLcFhXTW9TOGJrMXdlMUdZZThlNE5tb3FxR3p2c05EQ2RjT0lETkZPZEZ4TjMyazJNaDlTZTBjQzZlVGlRRFJlUWwyZ2xOTWd6X291TDZwUWd2cG1UblJVUjBpVk0?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMThvUmpYTW5TY3k5M3dGODhWa0RtOS1XY1ZHMVBBMEl0eU5UTVBLbWNZLVRTeFhBWnQzMjRMSF8zNV9oMWRUbzRhN0tieHJkblRyc0lZdnJQYmJ1aThMUGptc3VqbU1Fc0VqUldRUUptODA5VU5uZHhoS0FRS240MlB3MVpLRTE4d3cwODBMdndrS19GYkJEbExXSHZ6SVdOcjhuMkR5ek0?oc=5",
-        "https://openai.com/index/inside-the-codex-sandbox",
-        "https://openai.com/index/research-acceleration-jagged-frontier",
-        "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c5m2l90ez144o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw8r7510degno?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "astral-sh/uv",
-        "bojieli/ai-agent-book",
-        "google-research/paper-orchestra",
-        "hiroi-sora/umi-ocr",
-        "hkuds/cli-anything"
-      ],
-      "titles": [
-        "【最新进展】深圳APEC进入密集外交阶段，见面之后更要看成果",
-        "中韩自贸协定第二阶段谈判实质性完成：下一步看规则落地",
-        "俄乌战场转入地下：无人机正在改变“哪里还能走”",
-        "以军越过加沙“黄线”实施地面行动，停火解释权再起争执",
-        "缅甸面临罗兴亚人问题重大裁决，国家责任是焦点",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：AI加速研究，但“会做题”与“能独立科研”仍有距离",
-        "Google：Gemini 4 Neon发布，争夺“够强、够快”的日常入口",
-        "Anthropic：被报道瞄准逾1.4万亿美元上市估值，考验转向商业兑现",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达：领导层交接进入执行阶段，合作伙伴强调业务延续",
-        "特斯拉：Cybercab向特定客户开放销售，不等于全面无人驾驶放行",
-        "华为：Mate X8上手视频聚焦折痕，实际体验仍要看多种条件",
-        "华为：WATCH 5重启HarmonyOS 7测试版升级",
-        "苹果：iOS 27.3继续调整“液态玻璃”，重点是视觉舒适度"
-      ],
-      "updated_at": "2026-11-19T08:34:01.783349+08:00"
-    },
     "2026-11-20": {
       "urls": [
         "https://github.com/Panniantong/Agent-Reach",
@@ -1658,6 +1610,61 @@
       ],
       "updated_at": "2026-12-19T08:12:56.214772+08:00",
       "sent_at": "2026-12-19T08:12:56.214772+08:00"
+    },
+    "2026-12-20": {
+      "urls": [
+        "https://github.com/commaai/openpilot",
+        "https://github.com/google-gemini/gemini-skills",
+        "https://github.com/immich-app/immich",
+        "https://github.com/pathwaycom/serviette",
+        "https://github.com/vinta/awesome-python",
+        "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPVDBBSEZSXzhiWHE5dUxLZU5yeU9zWURtQ1pqTnN4T2VDVkd4Qkxmb2hKQUtoZVRoSkZOcVZDNG92UHRqWmduaVVtM25sSkRkZFFzQUNpb1o0VF91eVFCQU0zdmtaTDR1T1Q3bzdHZ1c1UkhlWXA5NmJxbG9ZdFZQYWtxMHUyYUZnTDBsSm0yX0xiRHRybE5YUHFBNDhwTkN5TXBUdUVjdDlhR0xHYnhtalgzTkhKQWMxOGxvcVY2X01CdDRfeGZpMmx6QmQ4clpibE9JVUdGbjV2bklLdlZ0ek5namJoZDhMT0s2aENDT2tuRGtnRHR1dDlacFAwbGs0NHhUbUVPVGx1OG1KSUVndDZ4cFBjR2RaYzZrWWQ3UXo4M3BLSVh1b3M2bHNnRi1IZGlSMkhwNlY5YWZOUlB5Z1F0eG1IRWlTdl9uRlp2TjVHeUg3TVBVUkJEaDd0R2JDdVJvejBQOGVyVUpsaHRwUGJ6SkYwdlRvVENRS2I3UExXZ3ZUS3ZwdlNodFZZYXY1OUVaVFIwUlJQWGtBS2Vma1R5MmpHNUREQkIyWHlxbU9fbDh2MXV5cWZWU3JjZDdLM2RvcVFtSDNqNXZzUjJGdmRNdFI?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RdGYzbkljLWFpYzJJLUh6eDhjQ0R0X01YMTNRWEZqZVJUSV90eURxVGc2eFFzWXB1d3pteUdQbko2N0FyRmZnVDVtVXEzUkVFV2w1T3hRTDdzQkYtQUxueUpmaEFIaUZGcmpj?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycHl4NUpwNDVsekhNc1pMXzFNeW52bURLU1Q1OGlibFFTREtQODhYaFNEVjQ0eUpTdktjY2dDLU1UU19RUUdZRWQwRDBscGoybS1QMUVxRTBCZkNLMWZEWG1pUHUzMUstUWJ2YVhSMlhiclAyaUtKZTNabw?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWE5VWxXekQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVWnNQSQ?oc=5",
+        "https://openai.com/business/customer-stories/qodo",
+        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/044/616.htm",
+        "https://www.ithome.com/1/044/617.htm",
+        "https://www.ithome.com/1/044/632.htm",
+        "https://www.ithome.com/1/044/635.htm",
+        "https://www.ithome.com/1/044/643.htm",
+        "https://www.ithome.com/1/044/646.htm",
+        "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+      ],
+      "repos": [
+        "commaai/openpilot",
+        "google-gemini/gemini-skills",
+        "immich-app/immich",
+        "pathwaycom/serviette",
+        "vinta/awesome-python"
+      ],
+      "titles": [
+        "罗马尼亚指控俄罗斯袭击三艘货船，黑海商航风险升高",
+        "美国拟向以色列出售约 60 亿美元武器，民主党高层公开反对",
+        "法国在抗议和财政压力中敲定选举年预算",
+        "智利铜矿发生泄漏，监管部门下令停运 10 天",
+        "斐济延长灾害状态，逾 65% 受监测水源处于临界水平",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜《新闻周刊》提起拟议集体诉讼，每篇作品最高索赔 15 万美元",
+        "OpenAI｜GPT-6.3 Astra 发布，六道汽车异响题首选答对五道",
+        "OpenAI｜GPT-Live-1.2 引入全双工视频，实时助手开始比拼打断体验",
+        "OpenAI｜Qodo 称代码审查速度达原先 1.5 倍，模型用量减半",
+        "Google｜推出新版 Gemini 智能体，媒体同时报道称接口费率翻倍",
+        "Google DeepMind｜可解释性研究员尼尔·南达辞职，呼吁放缓 AI 研发",
+        "Anthropic｜开源 Rattle 预览版，给 AI 写的系统代码加上可验证的证明",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜据报道黄仁勋重任 CEO 并进入董事会，继续游说对华芯片政策"
+      ],
+      "updated_at": "2026-12-20T08:12:46.752185+08:00",
+      "sent_at": "2026-12-20T08:12:46.752185+08:00"
     }
   }
 }
