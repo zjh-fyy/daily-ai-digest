@@ -1,53 +1,5 @@
 {
   "entries": {
-    "2026-11-21": {
-      "urls": [
-        "https://github.com/AgriciDaniel/claude-obsidian",
-        "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-        "https://github.com/laurent22/joplin",
-        "https://github.com/openvinotoolkit/openvino",
-        "https://github.com/toeverything/AFFiNE",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JZndRdU1HWElqeGtuSk1ySDFBS2dtcGFaS1BucEFxLUhCZ3l0Xzhtd1NJUGlkcWNZRmN2bXRfZzhTdFBMS05PZg?oc=5",
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hOVhvVDkxVENSOXktelVuMFk5UUQ1S05XdDhnaTNPZ1R2X2tiTVZ6NGZiUkw1U080dlJTdjU4b2hBTnJ2a3NudHpzNTEwYU1rU2VXTEtn?oc=5",
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tMTlMSEw5VVVkR1hqM1BSa09TZFNkeGxvQVFGUk0tN3I1V2w3SjNRRk1iMXIwTlBLd29yeGFZdjR0WEw0bERuVlZ2ekhXZ3JoSVhzTGJoNmdJZjl2?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sN1BHUWdHa2QzWU81dm9YQUoyR1FZYXFtejJlTC1LQ1FOMFZHbVJYdjl3djlhbmdSeFNVX2Joc21ZLUM2aEdJZmZWZFc0SGdUbTFBQVBMWk1maUs4cklLVGtB?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSnBnR3JraDZDTEZpRUVKcG5uRmk0NFk4b2l6UTJid0VBY0E4NDk5M3h0U2hkbXNtcTVvdVdIeTNBQ29GV2pnSTVYRzRIUXNYTnNjaGRfNG9ETlVTN1NnU1NLdVBkNGZTaEQ4SDBqUjZJcGRr?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlRVWE01Qm4tMzF5bnZxeFJXajNPR05fMTNxd184akFELTB1aF84OEZWUjRsUkRRMG4zYVlhRmI2T0lKZHV2MWVGbDdqNkdnWWNSenJkWWhtMkFzczFhMGEyLW0xM1B1Yy1lMGg5NUNLMkJ1TjhGZlBQeVZoUjRYZjVfcmtPNjlrQzVLNTYwRzFOSzY3WnJ6Z0NDd2Vvdw?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUs2dGZKcXM0TldoNEJPdjNSbzVQMVB0UkpkTzhreFpwc2VuRjUteDZ2TzNtTGhNZDZkSEd4RTdFMzVsWkxpTWRDOTRzWVNpSlVXOVNkVlVYZU93ZzQ1aGVVUklHdUpLbWxuME1rWEU3WEFkUkgxa3E2TXkwdllpLVNPMjVKYVREV0NRVlFaRjJWQU1KMUxrX2hGRlZiZnJhQ3pLMlpTMk5XMDB5RWc?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzlPdFVTT2cyVkhmMFVKNWZ1MnpNT0NLcURnblg4THMwUWNuYTRBLWUxU0ZSSUR5bk1zNnBmVlhIUjByNkN6TzVBNC1uaXQxM0dwY2FkMzZQdm00a0xyMXo3NFNpSUNPdERZWU82aGZLa0lNZHpMOXVnVDBVQW9lMmNrWEVRczVYS1Racm1NNlNERDBJeTFJRG1pZVRfTC1LTy1pNjhpVzRaeGRrY25kSzQ1aDNUUQ?oc=5",
-        "https://openai.com/index/combatting-adversarial-distillation",
-        "https://openai.com/index/introducing-medchembench",
-        "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "agricidaniel/claude-obsidian",
-        "laurent22/joplin",
-        "openvinotoolkit/openvino",
-        "toeverything/affine",
-        "xiaoyouchr/ghost-downloader-3"
-      ],
-      "titles": [
-        "美股进入回调区间：AI的技术前景，不能替企业估值兜底",
-        "英欧达成新协议：脱欧之后，重新降低做生意的摩擦",
-        "波兰称俄导弹落入境内：没有伤亡，仍是危险的升级信号",
-        "中国与印尼启动全面经济伙伴关系协定谈判：重点在“升级规则”",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：一边防能力被“搬走”，一边把科研评测做细",
-        "Google：Gemini强调速度，Duplex继续把AI推向实际办事",
-        "Anthropic：数学家宣称借助AI证明黎曼猜想，关键是接下来的核验",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达 NVIDIA：会计调查报道叠加股价下挫，先分清调查与定论",
-        "特斯拉 Tesla：意大利为自动驾驶系统亮绿灯，不等于全欧洲放行",
-        "华为 Huawei：OSTA星芒亮相，鸿蒙AI体验成为新品牌卖点",
-        "华为 Huawei：WATCH Air定档11月24日，轻薄之外还要看续航",
-        "苹果 Apple：【爆料】筹建AI智能体团队，目标是让电脑替你操作",
-        "📈 今日飙升热榜"
-      ],
-      "updated_at": "2026-11-21T08:05:02.768582+08:00"
-    },
     "2026-11-22": {
       "urls": [
         "https://github.com/ShareX/ShareX",
@@ -1671,6 +1623,65 @@
       ],
       "updated_at": "2026-12-21T08:12:44.527265+08:00",
       "sent_at": "2026-12-21T08:12:44.527265+08:00"
+    },
+    "2026-12-22": {
+      "urls": [
+        "https://antigravity.google/blog/antigravity-mobile/",
+        "https://github.com/HKUDS/Vibe-Trading",
+        "https://github.com/MengTo/Skills",
+        "https://github.com/QuantumNous/new-api",
+        "https://github.com/affaan-m/ECC",
+        "https://github.com/go-gitea/gitea",
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zb25CZFdCbi1NZ3FjaDBkTDBtSFA0ckFoUkN4T0ZKM2xpRlJ2X2VCbkxZVThtQ3RlX0lnaFFtbzFQnN3R4MEo?oc=5",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OSU9oZXJVY3hjdWlOZnd0b242bVQ1aEF2RTFfaFZDcGRkRGVpdFJ4LTVNWGFwMXhwLUN3aHExUUJRNzY0RDJSSlppbG8?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2N5Q3JPamY4c3luS3hPNEdpRmdtamVINDNLb3ByREplMS1GNVczcGVjZlFFUXRmWHdCU0M4ZV9VVGtoN09Jbm1pNW1TT0s3amtuUzI1NzJVMjdRd1Faenl1X2dGR0VmY0Z3SWU?oc=5",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/next-generation-game-development",
+        "https://openai.com/index/voyager",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/045/421.htm",
+        "https://www.ithome.com/1/045/423.htm",
+        "https://www.ithome.com/1/045/424.htm",
+        "https://www.ithome.com/1/045/433.htm",
+        "https://www.ithome.com/1/045/434.htm",
+        "https://www.ithome.com/1/045/437.htm",
+        "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+        "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+        "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      ],
+      "repos": [
+        "affaan-m/ecc",
+        "go-gitea/gitea",
+        "hkuds/vibe-trading",
+        "mengto/skills",
+        "quantumnous/new-api"
+      ],
+      "titles": [
+        "美国国会通过三项芯片出口法案，众议院以331票对0票放行",
+        "加沙空袭造成七人死亡，以色列防长给解除武装设下90天期限",
+        "伊朗军方借石油销售扩大财权，俄伊军贸中间人浮出水面",
+        "东南大学等高校开放国际学术资源通道，谷歌等网站纳入白名单",
+        "世卫组织确认乌鲁木齐报告三例MERS病例，其中一人死亡",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜推出 Voyager，让企业和研究者提前试用前沿模型",
+        "OpenAI｜GPT-Ada参与两项物理研究，还在两周内做出两款游戏",
+        "OpenAI｜拟用“困惑度”为AI研发限速，GPT-4o与o1基础模型出现同分",
+        "Google｜Antigravity登陆手机，离开电脑也能看进度、批改动",
+        "Anthropic｜发布Claude Opus 5.6与Sonnet 5.6，先拿手头的长任务试",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋回归后向员工致歉，董事会加强监督",
+        "特斯拉｜据报获欧盟辅助驾驶推广批准，首批开放范围待明确",
+        "华为｜鸿蒙7加入视频助手，MatePad Mini更新带来Apple Watch互联"
+      ],
+      "updated_at": "2026-12-22T08:12:42.592367+08:00",
+      "sent_at": "2026-12-22T08:12:42.592367+08:00"
     }
   }
 }
