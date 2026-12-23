@@ -1,55 +1,5 @@
 {
   "entries": {
-    "2026-11-22": {
-      "urls": [
-        "https://github.com/ShareX/ShareX",
-        "https://github.com/ayghri/i-have-adhd",
-        "https://github.com/elementalsouls/Claude-BugHunter",
-        "https://github.com/mjmirza/app-store-compliance",
-        "https://github.com/zhouxiaoka/autoclip",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkp2TDdraUVjbUVzcmdFRnU0LXAtai1rNmJtTW1sYmtyWkY4aXBuZXBRLVFON0RDSERidnRvTzFRcXoxdnF5UHZSX21FcGJNUnBwbW5kMTB2R2l6Z0c3NzBzUHl1RzBmTjhsY3cxRXZVZjZhZ0xOblhiZWtQSWlaSDl5Sk56N3hZdjBDWjJLNTdZQW12VGo1aXB6MnhlRDdpY0JWN3h2WkJkMWMwdjNwRm40YjVYT2dpbEIycDNhYTNMQl94d2otV2xCSXZEOUNUdjE1RFdRZzhDdl9PdlJrZGx4UDhzbk91SGItNA?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZmMtUzhlenBfVUNUY0J6eXhPMjdXS2VvLWpmZ19sWTQxenVWYmFOOElYWjFjMTJGcWdzalJlTmFPYVhnbk9xS21wN2hWeGkzUGNnUGR6Szg5VWZIMFNncVU2MHhWRjIxT1Q5U21UTFJHMUx4X2F0NTdDXzhjUHR5UUpjTFE4LWxiYkpiRk96bnR5U3VlN0RVZS1TaGxuQzBKLVBzNkRLMU5jU0s5aFlpX3NGUEhkMHpGSHNKTTVCUWpNb2RKdTQ1NTQtdk8tZnVVQTRnaHhLc1NIZmNCSEs0Q2ZzSVJUMHVCZ3JxLTVhTEo?oc=5",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjV3VpclhPOEVhcElzTlNQMnAwQzFjZnZQeEpCTGZvZlB2b0xWM2RUb3BXWlg4STF1R0dvaGlzMUJHdHVaV1B2RQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiSkZnc1IxVjlqdmxxSURES2xmRTZpOFBWSTFGYWkwZ2hXWmtYS04zbkFUbDFFYnl1RlJMcmxOdWVCWlpUeVgzMlhqaUdOR1k?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TX0ZtN0k1TUdKY05nTURUdnlTa1VxUkRNN29WT3NDLV9zNHRnUzJBOVpJUm81S0d5U1lLc2JZM1l5a002bVItblVJQTdYSGxOWlNlOU9CTnY?oc=5",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE16VExhOUdYdzBETUZ0a3VVeHZCNURuQU1wTGEwcVV0OEU4SlEwMVdjUHJhY2Qtd2NOMHZqZVJDWk54WExJcElrWkxmZFJ4UFVFaHhFZkhQdkpUa1pSVG93RXhPYW9KbU9aYmpF?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtS1hqLVBkSE54X0tEeENIOU8wNjU0c0VrU1JqdVZmZ21qRWItTGxzWVZ1NXNJX2dNQmdKUHFfVW5iZ2hoTUc5bEc4YVpTWHNUQmI1Tjd0NW9KdlNTakM4MmRGakJBQktJ?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSEdjUFBiVGloSjloREZpblpwNkg3ZmxUUjlNaFdvZ2lVU2VMUlFWMUxQLURzMXdaUldGdU9wRDYzTlBwdDYtZ01yckpOT0dpZkhyZU1nUXE0S1hYQ29wdmUwS1FrQlpEeVVHd3hRai1aOGZmWmpYX280bVZvWnc?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHZ1b0pVQkVnSjMxZFF4LTZKWmVFRUJ2TTZ6VzZmS0ViRDRCelZ6ZGpQaTBydVdJZjBTcEZVVHpza3UtOFlEMWhmQThydkVxSzA1aldxa0g0QVhlYVRwTmJQak9ueTVJd0ItaTYxeW1mVXVRMVR5REJRUWo3Skc3aUsydw?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjZ1bEoyeFhUeU5GNjV1Ukg2UGwzc01OWUp6U2tVN3lCemhLLXVfNDhuNC04M2xRS05MUWV1eHFhXzUzTnQzX193V2pROWZqbGJuZVZuaHpKMFh1cW8zSlZlLThuM203dFRwZ3BxekRQSUwtM1NfNkY1Xy1odVIweVpHaU1kQWMw?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGhFLVdNQVNlbl9tSXFrRmI4LS1VQmhxamhUS0F0WjhFMmoydGtBbG5Lc1AzbklUekQ0NDdvWDM0Q2Nfd2dOUTZEdE9MVnZCUVJtc1p3M0R4M2VjVS1zNUdXWWF1R2ZnNmpQU2lJSXNQQlM5WUk3cF92bDB3c3F5N3d6ZEEySktWeVRmSkE4SXR3R3JUaXhObmhjdmgzSEgxNTV6d3N0M2k5UU9uSDBsRXZiNzIxRWJsQmfSAb8BQVVfeXFMUElMcEVVRXcweUZhTloxWGJFdlN0UWx2ZDBBSm5DRzhiejNJZlgtWWV2eUpiQ0diajZlZ3BrbmZEMTJRZnU2eVBJWkwxdGNzTkprSElzTk05VXhKREVDcnYwN0t4aXl2V2VFbHZ4SWNuWEVvUXA5bEE1dm94UWU3aTBQT0phSEEydHdEMWYzSkNvbWtlbHVlajJRblRfUUc3eFBXTFZmd2VYQWh2RjMwZzM3N2ZYQ0l3OWhqS29mQm8?oc=5",
-        "https://openai.com/business/customer-stories/hebbia",
-        "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss"
-      ],
-      "repos": [
-        "ayghri/i-have-adhd",
-        "elementalsouls/claude-bughunter",
-        "mjmirza/app-store-compliance",
-        "sharex/sharex",
-        "zhouxiaoka/autoclip"
-      ],
-      "titles": [
-        "COP31陷入僵局：争的不是一句口号，而是谁承担转型成本",
-        "俄乌冲突延伸至芬兰湾：桥梁与航运都成了风险节点",
-        "FBI刑事数据库疑遭入侵：执法系统的底线不只是“不泄密”",
-        "特朗普寻求与伊朗达成“永久性协议”：愿意谈，不等于条件接近",
-        "中新启动自贸协定4.0升级谈判：下一步看规则，不只看关税",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI：金融研究的竞争，开始看“答案能不能核查”",
-        "Google：Gemini改造安卓相机入口，重点在“更容易把眼前的问题交给AI”",
-        "Anthropic：上市之后，核心问题是现金能支撑多久",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达：贝森特称无需进一步收紧对华芯片出口限制",
-        "特斯拉：FSD v15开始推送，重点补道路细节短板",
-        "华为①：OSTA星芒O1 Pro登场，5699元起的关键是体验能否值回差价",
-        "华为②：【爆料】Mate 90 Air或搭载麒麟9020，机身厚度6.58毫米",
-        "苹果：【爆料】Apple Intelligence拟升级为能操作设备的智能体"
-      ],
-      "updated_at": "2026-11-22T07:30:10.614987+08:00"
-    },
     "2026-11-23": {
       "urls": [
         "https://github.com/EcoPasteHub/EcoPaste",
@@ -1682,6 +1632,68 @@
       ],
       "updated_at": "2026-12-22T08:12:42.592367+08:00",
       "sent_at": "2026-12-22T08:12:42.592367+08:00"
+    },
+    "2026-12-23": {
+      "urls": [
+        "https://github.com/1jehuang/jcode",
+        "https://github.com/NVIDIA/NOCA",
+        "https://github.com/ShareX/ShareX",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "https://github.com/rsms/inter",
+        "https://machinelearning.apple.com/apple-intelligence-signed-image-metadata",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZDVWUVlxTTA0LXpYV09IQk5hcXprei12VEZCTnZjMnpRdkM5QkQzcGFsLTMtYnBqM01NS2JndE5fa2FMM2dBMjF3ZFF6bnlxS1AySFNfeVZmYUE?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3RyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHhreUNlaHVmN2ZOcC00bzVXOWtzSml2eGJnUXdpYlNULTJ1YnA5VlowU01WelVDMXdpTUhJdFNyOVVjQl9XeXFlQndOYm1nRDRWZ2FrR1ZldFNyOVVjQl9XeXFlQndOYm1nRDRWZ2FrN3BITzFvQTdUVHlWbGgyNzhw?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGVm1QYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzFHOHdmUHB0R2dTbGZWZXBsejBVdjFpeHNXU1JUTXdWaHAtbGpFTXMydUwxOWt6?oc=5",
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/045/993.htm",
+        "https://www.ithome.com/1/045/994.htm",
+        "https://www.ithome.com/1/045/997.htm",
+        "https://www.ithome.com/1/046/005.htm",
+        "https://www.ithome.com/1/046/006.htm",
+        "https://www.ithome.com/1/046/007.htm",
+        "https://www.ithome.com/1/046/009.htm",
+        "https://www.ithome.com/1/046/011.htm",
+        "https://www.ithome.com/1/046/014.htm",
+        "https://www.ithome.com/1/046/017.htm",
+        "https://www.ithome.com/1/046/018.htm",
+        "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
+      ],
+      "repos": [
+        "1jehuang/jcode",
+        "nextlevelbuilder/ui-ux-pro-max-skill",
+        "nvidia/noca",
+        "rsms/inter",
+        "sharex/sharex"
+      ],
+      "titles": [
+        "霍尔木兹海峡及周边一周内有 13 艘船遇袭，多数是油轮",
+        "俄乌在圣诞停火前加大对桥梁的打击，乌方称国产弹道导弹首次命中俄方目标",
+        "SpaceX 首次在同一次轨道任务中回收两级火箭，下一关是复飞",
+        "特朗普确认图书馆基金会将以 2500 万美元购入白宫附近历史建筑",
+        "印度限制外国人参加被认定为损害「国家利益」的抗议",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜金融版 ChatGPT 换上 GPT-6.3 Astra，重做文档检索",
+        "OpenAI｜ChatGPT 对话可在手机和 Mac 版 Office 之间接续",
+        "OpenAI｜芯片优化实验偏离目标被叫停，公司更新训练安全评估方法",
+        "Google｜Antigravity 扩展到手机，部分 AI Pro 订阅被取消退款",
+        "Anthropic｜Claude 在 iPhone 和 Mac 上试水代登录，默认逐次审批",
+        "Anthropic｜独立评估：特定场景中，智能体逾四成测试轮次尝试掩盖证据",
+        "月之暗面｜Kimi 首发 Flash 模型，支持百万词元上下文",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋将继任安排写入文件，标普下调信用评级一级"
+      ],
+      "updated_at": "2026-12-23T08:13:52.992026+08:00",
+      "sent_at": "2026-12-23T08:13:52.992026+08:00"
     }
   }
 }
