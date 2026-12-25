@@ -1,54 +1,5 @@
 {
   "entries": {
-    "2026-11-24": {
-      "urls": [
-        "https://github.com/EL4CTEO/fast-anything",
-        "https://github.com/JunkFood02/Seal",
-        "https://github.com/KnifeLemon/Filee",
-        "https://github.com/Marvisak/VIctory",
-        "https://github.com/iamajmeena/neonclipping",
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55STdnQTROaEx2azdxTVZpZWVEZENrd0FrNGJEUXpiaEUzc1BZMjNXVVNGb3FnT1lMSnJlVUtORkxReGlXUnBHMVV0NnlfQkYyRGtj?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZRjhpVHRkZHl3NkllSzZRSFQ3TE5jTnhkRzQwUldvd3V4dGhqblZiX3NHOHR1X1RMSzhzQkROWGVGWm0tYS13NzhVVlhCTTF2cWlBeGRFdU4?oc=5",
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVSUFZR3JpVTFGR2dvTnFXMXY1c0MwQzF1aEs0R09od1JYR2VtaXl1LTNPWTJ5aExGVE1fak5Talc4YXVlRFp4TV85aEtSQ0hxeDhDYTFxR2hfbUZX?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zV3c0bmNNaFV5WWZSWHMwWm56d21ZbW9ENzgzUjNvMlVtNmFoQ3lNaEhHNXJYMVlSY0F2MXA3OERueURlYlVmY2pmLWcyeW5RcWlIeURaWjcyY0hPYXEzbk9B?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10MkNyY3RPcXo1UTZBbUI3WGpFdS1CRWdYQ1lIR2V5Y2s5Vy1wS3IzMzFub2hxaHR5R054VW4xX3dIQURGWDE3RkxQZC12ZEhORWc4dzU4cXNmV2dnYmRmWnRvZTh4R0ZU?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVjdlbC0wcnVrSVowaFFBWHlXcW9iOTdSZV9BVEJLX3ZRWHlDYUEzMTZxei1XeVI5RjhabU5xc1dCMEhOWWtYY2dseVAzM0NRYkM0anZMdjdOTm5QN3dhVXA0ZF9veHhG?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE82OGFkWXdyZHZITy1wbXdJTTJvdTFxX2xkMUdlTWtFeWZBSjNwUW54ZXAwcUhsYWJPYlZfbUZzOWdlWGEtZnpyRTROOGdPR2tJcVZ1b083c3FMVW9zRFk0T3Q4ekt3VnpRRU50bHdqNA?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zMFhkdmg3TWluNFZUaTZmcXM0aWl1UHU3MWItMTgyZFpTT3FwYmt3dWRJYkQtZGJ5NzB5WEtwRVVhXzNfeXhtc1hMVUlNaDZyT1RwVXp5UWdnbE1DUUtpR3FjS0NVT2hmRlZQcW93ZG5xUHM?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Dclp4OGtXeG50X1lDV3BXYk1yTVJfbXdfNTlmNTF2Z0JMUUlwX2Q3ZElKdEpwOXNNekxCTVNqTXhYVmNBM082MGVkTncxcEJvMFZUSWlXYVpQSHJHQkJuOTh5NGJqS2RVT1doalBwWTFtODlKNklGVw?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBteW1raXJxMXVuZEJhM2ZNNlVTYW5mUWpFaXk1X1hra2c0RU9rZmJCTkZ6ZTBtamd5SnQ4OEM1eDZvekpFb3V1bE1HYUltUjRpeS00TGdTM05RZGtqVnZlOVdnM0JPdjVXY0pCbkQ5aTNfOE1odDdiV28tNUhKSkU?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjdRTW4wRVNpcVpxZkwwY21UU1hiWm9xZFktNVdHSmVxZENyUDhGRDBxNXhoNHpQLWlLTGdEN21Wdy1FM2FLNkF2ZXpEOHJWMkJoYnJOcUZmcmxlbUVTektuSUNOc3V4ZEZyUDR6MUFSTnZBUXNESUN4cDByYzlfYnVJYTdPM3c?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdktrVUd5d0c1dVV0VG5ZSnJEZmstVjQzZFNFdzd6MEFrRmM2YnRSaF95cEljZ0FOR1VIenBEV0VCRzRWTUVxYXZQYVdEb0E1UDBucGZWQ2VjR2t1UlcxLXJNVGdwYnJKdmRPQWR4U1BNSGR0VXpEQUZRRXhVd0RVYnQ0aTRBYk56bjhpUGMxLWU4QldpRUV2RzNtWVlYc2tzOGMwdzNaOFRhYm9fLTZRTDFLdlh3QQ?oc=5",
-        "https://openai.com/index/introducing-shirudo",
-        "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-        "https://z.ai/blog/glm-5.4"
-      ],
-      "repos": [
-        "el4cteo/fast-anything",
-        "iamajmeena/neonclipping",
-        "junkfood02/seal",
-        "knifelemon/filee",
-        "marvisak/victory"
-      ],
-      "titles": [
-        "深圳APEC之后：真正影响生意的，是共识如何落地",
-        "加州548名死囚获减刑：总统与州长争的是刑罚，也是不同行政权限",
-        "天宫将迎巴基斯坦航天员：空间站合作进入更具体的任务层面",
-        "乐施会警告加沙污染：战争的损失，不会随炮火停止而结束",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "OpenAI × Cisco推出Shirudo：补丁没装完，系统也需要防护",
-        "Gemini 4 Carbon进入Antigravity：先看能否接入你的工作入口",
-        "Claude今日无重大模型升级动态，重点让给GLM-5.4",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "英伟达：黄仁勋获重新任命，市场重新评估领导层稳定性",
-        "特斯拉：拟投33.1亿美元扩建德国工厂，押注Cybercab生产",
-        "华为：鸿蒙终端突破1亿，设备规模不等于每款应用都已好用",
-        "华为：Mate 90 Air官宣，轻薄路线仍要接受续航与散热检验",
-        "苹果【爆料】：iPhone Duo外屏或增加圆形小组件",
-        "苹果【爆料】：HomePod mini与AirPods Max或迎红色特别版"
-      ],
-      "updated_at": "2026-11-24T12:02:33.008566+08:00"
-    },
     "2026-11-25": {
       "urls": [
         "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -1699,6 +1650,63 @@
       ],
       "updated_at": "2026-12-24T08:13:41.256775+08:00",
       "sent_at": "2026-12-24T08:13:41.256775+08:00"
+    },
+    "2026-12-25": {
+      "urls": [
+        "https://github.com/AutomaApp/automa",
+        "https://github.com/Thysrael/Horizon",
+        "https://github.com/anthropics/sandbox-runtime",
+        "https://github.com/google-gemini/demolab",
+        "https://github.com/refined-github/refined-github",
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ESjBJeTEwcC0xR1lvdGVvWWR0NWpxWkNlMGE3MG1RXzYzWWp1M1VUY3J2TWQ2cUpwcWRQVURyS0FveFlfNDZOUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xYVh5UGUyUndaeTljZ3lvS2ZMeXRISzRWM2NCQ18xRVp0MHhXcW92S2tQU2sxN2Z0RHBqR0ZRVmMzVmxoMVpfRnE2Yk9n?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wNjVPM0h5TzhPWjJCOHFGbWVVYzRneV9ENGNBVzlKaHdMUkgwTWRtUmplNjBMeHdCN1NvRlpoU1E0MmxlOW1xeWZwdzlWb3hCei1fa1FMakRCVC1vSU5tRW1PTE8xdw?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IeDdSSllaTDRFektIQU1MSzQ2ZEFKbGZ6ZEN2T2wxNWJ3akNMMWd5ZE1ONFljeWRwVF9JTmRpeGxveUhSNFZMZ1dnRFB1LTJneURlOGpZbHozVktoTThnd2FSTEh2eXhuZDQ4ckVoSldYOEU0S1BvN21UZlk?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHI4Zm1mZXJoYThvRkd5d0tDbDFpZU5sSi0yTGhJTlYyZEdVSWtsZDdablZ3NlBCd1NnaFZCSGUtU0FtMUxIRmN1eWIwWi1MdVlvWGFFUGJhdFRpMFRYcFMwMU43M0I2eXNvNGJaNkZRSnQxdVoxQ0MyY250anNuTS1xVDNIcW04M2NQdE51cmEzWlBSTWdSUmE2THdiYzBKOW1BcEZVcjFnd9IBrAFBVV95cUxPakoxMjU5YzVlRXBfcWlxS2JhUFV0aU5TcUFIeWJ3eTRRZ2NFOEVOSzBnTm9QOFcxLWZ3bV9DR2JRRko0Y1RXRmk1bGRxMllvQ21YazgxTXkwTTdodjlOMkVLNm1XRkpQNnM5V3lhYWgzLVNPem50NUp0MjVsbHNhTEFPbjdaenR4ZmtWT3ZQZ0lkOHN1QzNrSXhzX0VHb1NPMVo1UjhTZVlJazJB?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEw3ajg?oc=5",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/047/235.htm",
+        "https://www.ithome.com/1/047/245.htm",
+        "https://www.ithome.com/1/047/247.htm",
+        "https://www.ithome.com/1/047/252.htm",
+        "https://www.ithome.com/1/047/253.htm",
+        "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+        "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+        "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      ],
+      "repos": [
+        "anthropics/sandbox-runtime",
+        "automaapp/automa",
+        "google-gemini/demolab",
+        "refined-github/refined-github",
+        "thysrael/horizon"
+      ],
+      "titles": [
+        "【最新进展】俄乌圣诞停火大体维持，乌克兰与盟友要求延长",
+        "【最新进展】新加坡拟起诉涉英伟达芯片风波企业，出口管制进入执法环节",
+        "巴基斯坦西北部葬礼遭爆炸袭击，《纽约时报》称至少 21 人死亡",
+        "比利时首相辞职，国王在圣诞讲话中敦促各党结束僵局",
+        "特朗普政府推进遣返，受访移民称曾被联合国移民官员施压返乡",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI｜在更严格条件下重启 EIM-1 测试，披露监控曾被员工移除",
+        "Google｜Gemini 升级推向受支持的安卓设备，谷歌地图接入 CarPlay",
+        "Google｜华盛顿州家长起诉谷歌，指控 Gemini 收集学生数据",
+        "Anthropic｜微软披露 Claude Code 参与重构 Win11 照片，首个可运行版用时一周",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达｜黄仁勋披露应急继任计划，突发情况下由多名高管共同接手",
+        "特斯拉｜Cybercab 首次交付私人客户，马斯克称可做到 200 MPGe",
+        "华为｜nova 17 View 开启预订，阔直板新机 1 月 5 日发布",
+        "华为｜醒图专业版上线鸿蒙电脑，跨设备修图可以用一组真素材来试"
+      ],
+      "updated_at": "2026-12-25T08:12:49.806466+08:00",
+      "sent_at": "2026-12-25T08:12:49.806466+08:00"
     }
   }
 }
