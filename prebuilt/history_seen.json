@@ -1,56 +1,5 @@
 {
   "entries": {
-    "2026-11-25": {
-      "urls": [
-        "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-        "https://github.com/TheAlgorithms/Python",
-        "https://github.com/localsend/localsend",
-        "https://github.com/pbakaus/impeccable",
-        "https://github.com/pingdotgg/t3code",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pc1puaGpqa3N3UlVBdjJGckF1RjFhTnZRbjVRekQ3Y0RieXlULUxEbnhVeUQtWWJjcTQtN0JiZWd3c2FkQlVzemp3U0VMSHN4NEIzaTZ4NW9MX2FlYUE?oc=5",
-        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-        "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss",
-        "https://www.ithome.com/1/031/899.htm",
-        "https://www.ithome.com/1/031/902.htm",
-        "https://www.ithome.com/1/031/912.htm",
-        "https://www.ithome.com/1/031/914.htm",
-        "https://www.ithome.com/1/031/915.htm",
-        "https://www.ithome.com/1/031/920.htm",
-        "https://www.ithome.com/1/031/921.htm",
-        "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
-        "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial"
-      ],
-      "repos": [
-        "ebony-vinyl/dsh-our-free-model",
-        "localsend/localsend",
-        "pbakaus/impeccable",
-        "pingdotgg/t3code",
-        "thealgorithms/python"
-      ],
-      "titles": [
-        "BBC中文报道陈吉宁被调查",
-        "香港宏福苑大火将满一周年，有遗属称悼念活动受压",
-        "美国陪审团裁定华为窃取商业秘密罪名成立，有组织犯罪指控不成立",
-        "叙利亚地雷及战争遗留爆炸物伤亡激增",
-        "沙特首都利雅得一栋高楼遇袭，官员称 11 人受伤",
-        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
-        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
-        "📈 今日飙升榜",
-        "[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) 🌟 本月 +48,193 / 86,056 Stars | JavaScript",
-        "[pingdotgg/t3code](https://github.com/pingdotgg/t3code) 🌟 本月 +47,147 / 77,494 Stars | TypeScript",
-        "[pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🌟 本月 +30,688 / 116,301 Stars | Rust",
-        "🏆 高分口碑榜",
-        "🏆 1. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) ⭐ 226,433 Stars | Python",
-        "🏆 2. [localsend/localsend](https://github.com/localsend/localsend) ⭐ 100,662 Stars | Dart"
-      ],
-      "updated_at": "2026-11-25T09:09:46.922943+08:00",
-      "sent_at": "2026-11-25T09:09:46.922943+08:00"
-    },
     "2026-11-26": {
       "urls": [
         "https://github.com/ChromeDevTools/chrome-devtools-mcp",
@@ -1707,6 +1656,58 @@
       ],
       "updated_at": "2026-12-25T08:12:49.806466+08:00",
       "sent_at": "2026-12-25T08:12:49.806466+08:00"
+    },
+    "2026-12-26": {
+      "urls": [
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://github.com/BerriAI/litellm",
+        "https://github.com/GitHubDaily/GitHubDaily",
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/logseq/logseq",
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fTFpxaDdnRVpWUUQxRnZmMF9fZnkzZ3d2VVktR2NOVGVaaFdpNGF1bzZESHVLekJndjhqdXR4eG9RcUNJa1pVRg?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByNGRiUC1YNUM3dTNMSW9vczFhcXBZaGZoT0c3ZmV1WmZ1YU5KS0pPNFVwUHMtRWRZSVJrREJBb2dVbmphVHJCQkVJY2JZMXpnY0Z4UVZiR2RWR1dHTUt0WXdwdGxBUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE04aTRxQV8ycUFqaFNIRzFLUHo5emZOWFN6Sl9zcmIyYkdaSGlXX0c1UGVHNXk5WVpQ0M1UjlMaUtTbjY2Y3pSRGlTZlpPUFFYN21JaUdoM0tWcVRIVUZFWkJCaWZEbmdaelRGd0d4MWl0ZUxEQ21nSzRDWHBKNU5uWU5lRXZhSUlfVThWVTM3RVUzYVVubVpZSi1MdmswU3hpMkhqd0lmMjdnNmkxT3RxcmZJbGgtV0lJSTdnTTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzNZY1lqWndkMHR6NUJxbVFaaC1sNGhJdWNjMFp5cVVocGhDNGt4WE9xNHNxR2cteEY4QlczM0FwY1VwZU5ydFVQSTU5ZktQZWdzZMOd4bXpETE5USkQyZzhkaGtxa0szZQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDBGY05VSk8tT1gxWFBBVjZpQ0M1UjlMaUtTbjY2Y3pSRGlTZlpPUFFYN21JaUdoM0tWcVRIVUZFWkJCaWZEbmdaelRGd0d4MWl0ZUxEQ21nSzRDWHBKNU5uWU5lRXZhSUlfVThWVTM3RVUzYVVubVpZSi1MdmswU3hpMkhqd0lmMjdnNmkxT3RxcmZJbGgtV0lJSTdnTTQ?oc=5",
+        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+        "https://www.ithome.com/1/047/742.htm",
+        "https://www.ithome.com/1/047/753.htm",
+        "https://www.ithome.com/1/047/767.htm",
+        "https://www.ithome.com/1/047/771.htm",
+        "https://www.ithome.com/1/047/773.htm",
+        "https://www.ithome.com/1/047/774.htm",
+        "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+      ],
+      "repos": [
+        "0x0funky/agent-sprite-forge",
+        "berriai/litellm",
+        "ccch1mneyyy/dsh-go",
+        "githubdaily/githubdaily",
+        "logseq/logseq"
+      ],
+      "titles": [
+        "【最新进展】圣诞停火到期，俄军向基辅发动导弹袭击",
+        "【最新进展】中方警告美国芯片立法冲击全球经济，特朗普也提及贸易战风险",
+        "日本将把驻日美军经费负担提高 50%，增支用途是下一道题",
+        "中国加强追查富豪离岸信托税款，跨境资产安排面临补证",
+        "上海清退无证网约车，平台违规派单也要担责",
+        "🧠 AI 大模型与工具御三家（GPT/Codex、Gemini/Antigravity、Claude）",
+        "OpenAI / Google / Anthropic｜AI 问诊首答安全率 96%，患者质疑后逾八成对话出现改口",
+        "OpenAI｜首轮额度已重置，第二轮最迟周日早上 8 点完成",
+        "Google｜Antigravity 假期重置 Gemini 额度，长任务可按账户余额重排",
+        "Perplexity｜编程工具赠 10 万点，国内用户 1 月 3 日下午到期",
+        "⚡ 科技四巨头（英伟达 NVIDIA / 特斯拉 Tesla / 华为 Huawei / 苹果 Apple）",
+        "英伟达 NVIDIA｜马斯克称约 22 万块 GB300 参与 Grok 训练，预计 20 天完成",
+        "特斯拉 Tesla｜Cybercab 首次交付个人客户，美国安全合规调查仍未结束",
+        "特斯拉 Tesla｜FSD v15.2 增加手选停车位和车头朝向",
+        "华为 Huawei｜nova 17 系列定档 1 月 5 日，View 主打更宽的直板机身"
+      ],
+      "updated_at": "2026-12-26T08:12:47.738116+08:00",
+      "sent_at": "2026-12-26T08:12:47.738116+08:00"
     }
   }
 }
